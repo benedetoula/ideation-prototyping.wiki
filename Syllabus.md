@@ -12,7 +12,7 @@ _~Confucius_
 _&quot;Unfortunately a lack of planning on your part,_  
 _Does not constitute an emergency on my part.&quot;_  
 
-_~Anonymous_
+_~Anonymous genius_
 
 ---
 
