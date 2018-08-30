@@ -16,7 +16,7 @@ _~Anonymous genius_
 
 ---
 
-##  How to find me 
+##  How to Find Me 
 
 **Who:** Benedetta Piantella • benedetta.piantella@nyu.edu  
 **When:** Fall 2018 • Thursdays 12:40PM-4:20PM • 3 credit hrs  
@@ -32,13 +32,13 @@ For anything lengthy, personal requests or feedback, please use email to contact
 
 Call me old school but I still prefer **in person** or **email**! 
 
-## Course description
+## Course Description
 
 In this class, we will investigate and explore the creative process in order to generate ideas for art, tech and design projects and/or business endeavors. The course will show how ideation, design research, design thinking and prototyping can inspire, inform, and bring depth to what one ultimately creates. Students will expand their arsenal of design research skills, learn how to think critically about their audience, content, form, and processes, as well as, understand the importance of utilizing more than one research and design strategy.
 
 Prerequisite: None
 
-### Course goals
+### Course Goals
 
 * Develop conceptual thinking skills to generate ideas and content in order to solve problems or create opportunities. 
 * Develop a research and studio practice through inquiry and iteration. 
@@ -49,7 +49,7 @@ Prerequisite: None
 * Improve writing, documentation, and presentation skills
 
 
-### Learning outcomes
+### Learning Outcomes
 
 By the end of this course students should be able to:
 
@@ -58,7 +58,7 @@ By the end of this course students should be able to:
 * Have a strong sense of time management skills 
 * Feel empowered to assess one’s own ideas, and to edit, iterate and transform however appropriate 
 
-### COURSE STRUCTURE
+## Course Structure
 
 The course will be comprised of lectures, critiques, discussions, readings, screenings, exercises and projects. 
 
@@ -113,28 +113,7 @@ There will be separate group and individual exercises and projects that require 
 *   Framing and positioning
 *   Storytelling, engaging, communicating, selling
 
-### STUDENT RESPONSIBILITIES
-
-* Schedule your time (keep a calendar of some sort) 
-* Come to class on time and participate (be present and engaged)
-* Study outside of class (ideally with classmate(s)
-* Devote at a minimum 4 to 8 hours per week outside of class, fulfilling homework assignments, reading, and studying concepts covered in class.
-* Consult slack at least once a week for up to date info
-* Complete all assignments by due dates
-* Acquire and read all assigned readings before they are due
-* Action – do your absolute best
-* Strive for continuous improvement
-* Direct message me on slack re: contact about logistics (when, where, how many?) only
-* Talk to me in person about issues and problems. Do not direct message me long conversations on slack. (if your email turns into a paragraph or two that means you should be talking to me in person, not emailing me.)
-* Have desire amounting to enthusiasm (to learn, to explore)
-* Have patience, persistence, and discipline 
-* Be creative
-* Pay attention to detail & craft
-* Have self-confidence and pride in your work
-* Take risks & be fearless in your projects
-* Have fun!
-
-### EVALUATION & GRADING
+## Evaluation & Grading
 
 * All work assigned will be completed and delivered on the due date, otherwise you will receive a failing grade for that assignment. In other words, late work will not be accepted.
 * Makeup assignments are only available when discussed with and approved by the instructor in advance of the due date.
@@ -142,7 +121,7 @@ There will be separate group and individual exercises and projects that require 
 
 Your final grade will be based on a synthesis of quantitative & qualitative rubrics:
  
-##### Quantitative Grading Overview
+### Quantitative Grading Overview
 
 *   5% [Input Map](input_map.md)
 *   2.5% [Project Evolution Timeline](evolution_timeline.md)
@@ -154,7 +133,7 @@ Your final grade will be based on a synthesis of quantitative & qualitative rubr
 *   20% [Future Dystopia / Utopia Project](future.md)
 *   30% [Creative Process Annotated Bibliography & Video Documentary](creative_process.md)
 
-##### Qualitative Grading Overview
+### Qualitative Grading Overview
 
 *   **A Exceptional** (Work of exceptional quality; Exceeds Expectations)
 *   **A- Excellent** (Work of high quality)
@@ -168,33 +147,16 @@ Your final grade will be based on a synthesis of quantitative & qualitative rubr
 *   **D Inadequate** (Deficient, but passing)
 *   **F Unacceptable** (The performance and/or attendance of the student has failed course requirements.) 
 
-### ATTENDANCE
+### Attendance
 
 * Needless to say, **attendance is mandatory**. Since there is so much technical, conceptual, and design information to absorb, regular attendance is key. You can get away with two excused or one unexcused absence per semester. Additional absences will affect your grade negatively.
 * Also needless to say, **you need to be on time**. Consistent lateness will affect your grade. Contact the professor IN ADVANCE if you will not be in class or will be coming late to class. 
 * Attendance is absolutely mandatory for the midterm and final presentations / critiques.
 
-### TECHNOLOGY USE IN THE CLASSROOM
-
-Laptop computers and other mobile devices are invaluable tools for artists, designers, and students when used responsibly. However, this technology can also be incredibly distracting, especially in the classroom. When in class, you may use your laptops and other devices for any activities pertaining to the course: taking notes, researching material relevant to our readings and discussions, doing homework, making class presentations, etc. However, the following uses are unacceptable: checking email, instant messaging, texting, using social networking sites such as facebook, online shopping, etc. Also, during class screenings, your laptops should not be used.
-
-Special note on phones. Cellphone use in the classroom is not acceptable. Turn you phone off, or put it airplane mode. Think of the battery life you'll be saving. If you are using a phone in class, it will count as an unexcused absence and negatively affect your grade.
-
-### ACADEMIC HONESTY
-
-All work for this class must be your own and specific to this semester. Any work recycled from other classes or from another, non-original source will be rejected with serious implications for the student. Plagiarism, knowingly representing the words or ideas of another as one’s own work in any academic exercise, is absolutely unacceptable. Any student who commits plagiarism must re-do the assignment for a grade no higher than a D. In fact, a D is the highest possible course grade for any student who commits plagiarism. Please use the MLA style for citing and documenting source material.   
-
-
-### ACADEMIC ACCOMMODATIONS
-
-If you are student with a disability who is requesting accommodations, please contact New York University’s Moses Center for Students with Disabilities at 212-998-4980 or mosescsd@nyu.edu.  You must be registered with CSD to receive accommodations.  Information about the Moses Center can be found at www.nyu.edu/csd. The Moses Center is located at 726 Broadway on the 2nd floor.
-
-
 ### REQUIRED SUPPLIES
 *   A Notebook or Sketchbook (Analog or Digital (i.e. Evernote, Paper by FiftyThree, etc.))
 *   Digital Camera (You can also use a smart phone.)
 *   Digital Storage (Thumb Drives or External Hard Drive, Laptop, etc)
-
 
 ### REQUIRED READINGS
 
@@ -230,7 +192,25 @@ See Appendix - add link
 * Self Assessments
 
 ### Projects
-* Creative Process Annotated Bibliography & Video Documentary
-* Longer term project (could be Future Dystopia/Utopia Project)
+* Creative Process (Video Documentary & Annotated Bibliography)
+* Longer term project (could be Future Dystopia/Utopia Project or a product of your own imagination)
 
+## Course Policies
+As an instructor and part of NYU, I am committed to maintaining a positive learning environment where people can safely ask questions, engage in thoughtful discussion and challenge themselves both academically and creatively.
 
+## Technology Use in Class
+Laptop computers and other mobile devices are invaluable tools for artists, designers, and students when used responsibly. However, this technology can also be incredibly distracting, especially in the classroom. When in class, you may use your laptops and other devices for any activities pertaining to the course: taking notes, researching material relevant to our readings and discussions, doing homework, making class presentations, etc. However, the following uses are unacceptable: checking email, instant messaging, texting, using social networking sites such as facebook, etc. Also, during class screenings, your laptops should not be used.
+
+Special note on phones. Cellphone use in the classroom is not acceptable. Turn you phone off, or put it airplane mode. Think of the battery life you'll be saving. If you are using a phone in class, it will count as an unexcused absence and negatively affect your grade.
+
+## Shop Training
+Using the shop and its facilities (laser cutter, 3D printer, etc.) requires a standard training session. If you are interested in using the shop, please make sure to sign up for a training slot (sign-up sheet on the shop door).
+
+## Academic Integrity
+All work for this class must be your own and specific to this semester. Any work recycled from other classes or from another, non-original source will be rejected with serious implications for the student. Plagiarism, knowingly representing the words or ideas of another as one’s own work in any academic exercise, is absolutely unacceptable. Any student who commits plagiarism must re-do the assignment for a grade no higher than a D. In fact, a D is the highest possible course grade for any student who commits plagiarism. Please use the MLA style for citing and documenting source material.
+
+## Academic Accommodations
+If you are student with a disability who is requesting accommodations, please contact New York University’s Moses Center for Students with Disabilities at 212-998-4980 or mosescsd@nyu.edu. You must be registered with CSD to receive accommodations. Information about the Moses Center can be found at www.nyu.edu/csd. The Moses Center is located at 726 Broadway on the 2nd floor.
+
+## Discrimination and Harassment
+Discrimination and harassment are behaviors that are incompatible with the standard of conduct required of a member of the NYU community in the workplace or in any college-related setting, including but not limited to off-campus, college-related events and activities.
