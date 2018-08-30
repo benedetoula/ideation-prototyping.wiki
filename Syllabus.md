@@ -8,56 +8,55 @@ _I do and I understand.&quot;_
 _~Confucius_
 
 ---
+
+_&quot;Unfortunately a lack of planning on your part,_  
+_Does not constitute an emergency on my part.&quot;_  
+
+_~Anonymous_
+
+---
+
 ##  How to find me 
 
-    WHO: Benedetta Piantella • benedetta.piantella@nyu.edu
-    WHEN: Fall 2018 • Thursdays 12:40PM-4:20PM • 3 credit hrs
-    WHERE: 2MTC MAGNET 811 
-    Office Hours: Tuesdays & Wednesdays, by appointment    
+**Who:** Benedetta Piantella • benedetta.piantella@nyu.edu  
+**When:** Fall 2018 • Thursdays 12:40PM-4:20PM • 3 credit hrs  
+**Where:** 2MTC MAGNET 811  
+**Office Hours:** Tuesdays & Wednesdays, by appointment      
 
 For in person meetings, please book some office hours below:    
-
 #### [Office Hours Calendar](https://www.google.com/) 
 
-The purpose of the Slack channel is to allow for direct communication among students, posting course-related announcements, discussion and questions. Feel free to share web-related links, articles, and inspiration. This is also a great place to ask questions about what you're working on or things you're struggling with technically. You may, of course, email me individually, but most likely someone else in the class has the same question so it's a great way to learn from each other.  For anything lengthy, personal requests or feedback, please use email to contact me and not Slack.
-
+The purpose of the Slack channel is to allow for direct communication among students, posting course-related announcements, discussion and questions. Feel free to share web-related links, articles, and inspiration. This is also a great place to ask questions about what you're working on or things you're struggling with. You may, of course, email me individually, but most likely someone else in the class has the same question so it's a great way to learn from each other.   
+For anything lengthy, personal requests or feedback, please use email to contact me and not Slack.
 #### [Slack Channel for the class](https://join.slack.com/t/benedetta-idm-classes/shared_invite/enQtNDI0MjE5MjE1NzQ5LTEwM2ZiNzkyODVjOTdiOGVjZWJmZTEwOGZlMzAyZTVhMmU5MDdiOTBkMmMxZTU0MzczYWI2NzkyODBjMDdlMTI)
 
-Call me old school but I still prefer in person or email! 
+Call me old school but I still prefer **in person** or **email**! 
 
-## Welcome to Ideation &amp; Prototyping!
+## Course description
 
 In this class, we will investigate and explore the creative process in order to generate ideas for art, tech and design projects and/or business endeavors. The course will show how ideation, design research, design thinking and prototyping can inspire, inform, and bring depth to what one ultimately creates. Students will expand their arsenal of design research skills, learn how to think critically about their audience, content, form, and processes, as well as, understand the importance of utilizing more than one research and design strategy.
 
 Prerequisite: None
 
-### PROGRAM GOALS
+### Course goals
 
-The following Integrated Digital Media program goals are introduced and reinforced within this course. Students will:
-
-*   develop conceptual thinking skills to generate ideas and content in order to solve problems or create opportunities
-*   develop a research and studio practice through inquiry and iteration
-*   develop critical thinking skills that will allow them to analyze and position their work within cultural, historical, aesthetic, economic, and technological contexts
-*   develop collaboration skills to actively and effectively work in a team or group
-
-### COURSE GOALS
-
-To get students to:
-
-*   develop a rigorous, iterative process for looking, questioning, thinking, making, and communicating that challenges assumptions and preconceived ideas
-*   use their imagination to create something entirely new &amp; innovative OR to reinvent an old idea into something new
-*   introduce students to the many research &amp; design methodologies available to them
-*   develop skills of description, research, analysis, visualization, design and critical thinking
-*   improve writing, documentation, and presentation skills
-*   facilitate collaboration
+* Develop conceptual thinking skills to generate ideas and content in order to solve problems or create opportunities. 
+* Develop a research and studio practice through inquiry and iteration. 
+* Develop critical thinking skills that will allow to analyze and position work within cultural, historical, aesthetic, economic, and technological contexts. 
+* Develop collaboration skills to actively and effectively work in a team or group. 
+* Develop a rigorous, iterative process for looking, questioning, thinking, making, and communicating that challenges assumptions and preconceived ideas 
+* Use imagination to create something entirely new & innovative OR to reinvent an old idea into something new 
+* Improve writing, documentation, and presentation skills
 
 
-### LEARNING OUTCOMES
+### Learning outcomes
 
 By the end of this course students should be able to:
 
-*   to search for and recognize opportunities and transform ideas and inspirations into tangible and visible creations
-
+* Search for and recognize opportunities and transform ideas and inspirations into tangible and visible creations
+* Have the ability to examine ideas and provide critical feedback in an articulate manner 
+* Have a strong sense of time management skills 
+* Feel empowered to assess one’s own ideas, and to edit, iterate and transform however appropriate 
 
 ### COURSE STRUCTURE
 
@@ -216,24 +215,22 @@ _The following list of required media may be incomplete and is subject to change
 * [Metal Gear Solid Documentary: Watch The Making of a Hollywood Game](https://youtu.be/eJVYND_YRx8) 
 * [Metal Gear Solid Documentary: Hideo Kojima's Gene](https://youtu.be/2nM7TLbs6fE)
 
-### [RECOMMENDED RESOURCES](recommended_resources.md)
-See Appendix
+## Additional Resources
+See Appendix - add link
 
-### PROJECTS & ASSIGNMENTS
+## Projects & Assignments
 
-All due dates can be found in the calendar. This is just an overview and description of all the projects for the course.
+### Assignments
+* Constant Input Choices
+* Personal Inventory
+* Input Map
+* Process Website
+* Project Evolution Timeline
+* Notebook or Sketchbook
+* Self Assessments
 
-#### Projects
-* [Creative Process Annotated Bibliography & Video Documentary](creative_process.md)
-* [Future Dystopia / Utopia Project](future.md)
+### Projects
+* Creative Process Annotated Bibliography & Video Documentary
+* Longer term project (could be Future Dystopia/Utopia Project)
 
-#### Assignments
-* [Constant Input Choices](constant_input_choices.md)
-* [Personal Inventory](personal_inventory.md)
-* [Input Map](input_map.md)
-* [Process Website](process_website.md)
-* [Project Evolution Timeline](evolution_timeline.md)
-* [Notebook or Sketchbook](notebook_or_sketchbook.md)
-* [Self Assessments](self_assessments.md) 
-* Museum or gallery visit, talk, or meetup
 
