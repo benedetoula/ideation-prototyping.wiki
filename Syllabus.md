@@ -1,5 +1,4 @@
 #### This Syllabus is a living document and subject to change! 
-# DM-UY 1143 A - Ideation and Prototyping
 
     WHO: Benedetta Piantella • benedetta.piantella@nyu.edu
     WHEN: Fall 2018 • Thursdays 12:40PM-4:20PM • 3 credit hrs
