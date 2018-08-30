@@ -1,12 +1,5 @@
 #### This Syllabus is a living document and subject to change! 
 
-    WHO: Benedetta Piantella • benedetta.piantella@nyu.edu
-    WHEN: Fall 2018 • Thursdays 12:40PM-4:20PM • 3 credit hrs
-    WHERE: 2MTC MAGNET 811 
-    Office Hours: Tuesdays & Wednesdays, by appointment        
-
-#### [Office Hours Calendar](https://www.google.com/) 
-#### [Slack Channel for the class](https://join.slack.com/t/benedetta-idm-classes/shared_invite/enQtNDI0MjE5MjE1NzQ5LTEwM2ZiNzkyODVjOTdiOGVjZWJmZTEwOGZlMzAyZTVhMmU5MDdiOTBkMmMxZTU0MzczYWI2NzkyODBjMDdlMTI)
 ---
 _&quot;I hear and I forget._  
 _I see and I remember._  
@@ -15,6 +8,22 @@ _I do and I understand.&quot;_
 _~Confucius_
 
 ---
+##  How to find me 
+
+    WHO: Benedetta Piantella • benedetta.piantella@nyu.edu
+    WHEN: Fall 2018 • Thursdays 12:40PM-4:20PM • 3 credit hrs
+    WHERE: 2MTC MAGNET 811 
+    Office Hours: Tuesdays & Wednesdays, by appointment    
+
+For in person meetings, please book some office hours below:    
+
+#### [Office Hours Calendar](https://www.google.com/) 
+
+The purpose of the Slack channel is to allow for direct communication among students, posting course-related announcements, discussion and questions. Feel free to share web-related links, articles, and inspiration. This is also a great place to ask questions about what you're working on or things you're struggling with technically. You may, of course, email me individually, but most likely someone else in the class has the same question so it's a great way to learn from each other.  For anything lengthy, personal requests or feedback, please use email to contact me and not Slack.
+
+#### [Slack Channel for the class](https://join.slack.com/t/benedetta-idm-classes/shared_invite/enQtNDI0MjE5MjE1NzQ5LTEwM2ZiNzkyODVjOTdiOGVjZWJmZTEwOGZlMzAyZTVhMmU5MDdiOTBkMmMxZTU0MzczYWI2NzkyODBjMDdlMTI)
+
+Call me old school but I still prefer in person or email! 
 
 ## Welcome to Ideation &amp; Prototyping!
 
