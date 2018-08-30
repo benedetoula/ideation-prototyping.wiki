@@ -1,1 +1,1 @@
-fhfhfhf
+Below is a list of everyone's process website. Please make sure you keep up with documenting your responses, assignments and overall development of your projects. It is incredibly important to document your work for posterity and also because it is part of your grade :)  
