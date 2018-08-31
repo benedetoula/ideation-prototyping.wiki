@@ -156,15 +156,15 @@ Your final grade will be based on a synthesis of quantitative & qualitative rubr
 ## Projects & Assignments
 
 ### Assignments
-* Creative Input or Output
-* Creative Process (Video Documentary & Annotated Bibliography)
-* Personal Inventory
-* Concept Map
-* Process Website
-* Self Assessments
+* [Creative Input or Output](https://github.com/benedetoula/ideation-prototyping/wiki/Creative-Input-or-Output)
+* [Creative Process Video Documentary and Annotated Bibliography](https://github.com/benedetoula/ideation-prototyping/wiki/Creative-Process)
+* [Personal Inventory](https://github.com/benedetoula/ideation-prototyping/wiki/Personal-Inventory)
+* [Concept Map](https://github.com/benedetoula/ideation-prototyping/wiki/Concept-Map)
+* [Process Website & Documentation](https://github.com/benedetoula/ideation-prototyping/wiki/Process-Websites)
+* [Self Assessments](https://github.com/benedetoula/ideation-prototyping/wiki/Self-Assessments)
 
 ### Projects
-* Midterm & Final Project (could be Future Dystopia/Utopia Project or a product of your own imagination)
+* [Midterm & Final Project](https://github.com/benedetoula/ideation-prototyping/wiki/Midterm-and-Final-Project) (could be Future Dystopia/Utopia Project or a product of your own imagination)
 
 ## Materials Needed for Class 
 *   A Notebook or Sketchbook (Analog or Digital (i.e. Evernote, Paper by FiftyThree, etc.))
@@ -180,10 +180,6 @@ _The following list of required readings may be incomplete and is subject to cha
 * Trollbäck, Jakob. [One Designer Shares: How to Use Design to Tell a Story](http://www.howdesign.com/article/storytelling/) HOW Design. 23 Jan. 2008. 
 * [IDEO’s Human-centered Design Toolkit](http://www.designkit.org/resources/1) (available free online)
 
-### Suggested Books
-* AIGA’s Ethnography Primer (available free online) 
-* Writing for Visual Thinkers: A Guide for Artists and Designers by Andrea Marks. 
-
 ### Must Watch 
 _The following list of required media may be incomplete and is subject to change. Please see the course website for updates._
 
@@ -191,6 +187,10 @@ _The following list of required media may be incomplete and is subject to change
 * [Ira Glass on storytelling](https://www.youtube.com/watch?v=5pFI9UuC_fc&list=PLE108783228F1E008)
 * [Metal Gear Solid Documentary: Watch The Making of a Hollywood Game](https://youtu.be/eJVYND_YRx8) 
 * [Metal Gear Solid Documentary: Hideo Kojima's Gene](https://youtu.be/2nM7TLbs6fE)
+
+### Suggested Books
+* AIGA’s Ethnography Primer (available free online) 
+* Writing for Visual Thinkers: A Guide for Artists and Designers by Andrea Marks. 
 
 ## Additional Resources
 See Appendix - add link
