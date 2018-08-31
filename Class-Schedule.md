@@ -20,12 +20,13 @@
 - Talk about generating new ideas 
 - In-class Brainstorming exercise
 - Discuss initial research (e.g. collecting, obsessing, hoarding, remixing)  
+- In-class drawing exercise 
 
 #### Assignments due next class: 
 - Read [Module 2](http://teaching.polishedsolid.com/ip/mod2/content/index.html) 
 - Watch [Everything Is A Remix](http://everythingisaremix.info/watch-the-series) 
-- Write a response with your reactions to the videos, on your Process Website 
-- Personal Inventory  
+- Write a response with your reactions to the videos on your Process Website 
+- [Personal Inventory](https://github.com/benedetoula/ideation-prototyping/wiki/Personal-Inventory)  
 
 ## Class 3: Researching - 9/20  
 
