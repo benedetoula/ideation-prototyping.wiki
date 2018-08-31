@@ -1,3 +1,4 @@
+![](https://image.ibb.co/mJr25K/IDEATION.jpg)
 
 ## Class 1: Introduction - 9/6 
  
@@ -13,9 +14,6 @@
 - Set up the [Process Website](https://github.com/benedetoula/ideation-prototyping/wiki/Process-Websites)
 - Choose the [Creative Input or Output](https://github.com/benedetoula/ideation-prototyping/wiki/Creative-Input-or-Output) 
 - Write a list of ideas/topics you are interested in exploring this semester and post it onto your Process Website
-
-![](https://image.ibb.co/mJr25K/IDEATION.jpg)
-
 
 ## Class 2: Brainstorming - 9/13
 
