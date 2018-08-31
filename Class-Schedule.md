@@ -59,21 +59,21 @@
 ## Class 5: Prototyping - 10/4  
 - In-class Quick 5 minute presentations
 - Discuss breaking projects up into smaller chunks 
-- Tour of Tandon Makerspace 
+- Tour of [NYU Makerspace](http://makerspace.engineering.nyu.edu/) 
 - Talk about rapid prototyping 
 - In-class quick prototyping exercise
 
 #### Assignments due next class: 
 
+- Read [Module 8](http://teaching.polishedsolid.com/ip/mod5/content/index.html) and [Module 9](http://teaching.polishedsolid.com/ip/mod5/content/index.html)
 - Work on a rough prototype for very early user testing 
 - Come up with a list of questions you would like to answer during your user testing. Document it on your Process Website
 
 ## Class 6: User-testing - 10/11  
 
 - In class watch Creative Process 
-- In class user testing / feedback / crit session
-- talk about users 
-- talk about personas 
+- In class user-testing. Collect feedback during crit session 
+- Discuss users & personas 
 
 #### Assignments due next class: 
 
@@ -126,7 +126,10 @@ SHIFT UP A WEEK
 - narrative 
 
 #### Assignments due next class: 
-- bust ass 
+
+- Watch [Ira Glass on storytelling (all 4 parts)](https://www.youtube.com/watch?v=5pFI9UuC_fc&list=PLE108783228F1E008) 
+- Write a response to Ira Glass on Storytelling and post on your Process Website. _Do not write a summary. In other words, do not regurgitate what he says. Discuss any epiphanies or insights that occurred while watching, how it reflects your own process (or does not and why) or how it will inform or change your own process (or will not and why)._
+- Bust ass 
 
 ## No Class - 11/22  
 
