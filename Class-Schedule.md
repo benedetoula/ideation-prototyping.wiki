@@ -16,10 +16,11 @@
 
 ## Class 2: Brainstorming - 9/13
 
-- In-class review of assignments & discussion
+- In class review of assignments & discussion
 - Talk about generating new ideas 
-- In-class Brainstorming exercise
+- In class Brainstorming exercise
 - Discuss initial research (e.g. collecting, obsessing, hoarding, remixing)  
+- In class create pairs for the Creative Process Assignment & shortly thereafter a schedule of due dates
 
 #### Assignments due next class: 
 - Read [Module 2](http://teaching.polishedsolid.com/ip/mod2/content/index.html) 
@@ -30,13 +31,12 @@
 
 ## Class 3: Researching - 9/20  
 
-- In-class review of assignments & discussion
+- In class review of assignments & discussion
 - Dig deeper: literary review & other search tools 
 - Competitive analysis, aka what else is out there? 
 - Opportunities & Gaps 
-- In-class drawing exercises 
+- In class drawing exercises 
 - Moodboards, Cornell boxes, etc. 
-- In-class create pairs for the Creative Process Assignment & shortly thereafter a schedule of due dates
  
 #### Assignments due next class: 
 
@@ -45,10 +45,10 @@
 - [Concept Map](https://github.com/benedetoula/ideation-prototyping/wiki/Concept-Map) 
   
 ## Class 4: Communicating Ideas - 9/27  
-- In-class review of assignments & discussion
+- In class review of assignments & discussion
 - Discuss sketching and other visual communication tools 
 - Talk about presentations, video and other forms of documentation
-- In-class start organizing your thoughts 
+- In class start organizing your thoughts 
 
 #### Assignments due next class: 
 
@@ -57,11 +57,11 @@
 - Complete [Self Assessment 1](https://github.com/benedetoula/ideation-prototyping/wiki/Self-Assessments) 
 
 ## Class 5: Prototyping - 10/4  
-- In-class Quick 5 minute presentations
+- In class Quick 5 minute presentations
 - Discuss breaking projects up into smaller chunks 
 - Tour of [NYU Makerspace](http://makerspace.engineering.nyu.edu/) 
 - Talk about rapid prototyping 
-- In-class quick prototyping exercise
+- In class quick prototyping exercise
 
 #### Assignments due next class: 
 
