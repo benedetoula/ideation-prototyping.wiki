@@ -48,7 +48,7 @@
 - Discuss [Midterm & Final Project](https://github.com/benedetoula/ideation-prototyping/wiki/Midterm-and-Final-Project)
 - In class start organizing your thoughts 
 #### Assignments due next class: 
-- Create a [Moodboard](https://www.pinterest.com/search/pins/?q=Moodboards&rs=typed&term_meta[]=Moodboards%7Ctyped), or a [Cornell box](https://www.josephcornellbox.com/gallery_menu03.htm), or any other form of representation of your current idea 
+- Create a [Moodboard](https://www.pinterest.com/search/pins/?q=Moodboards&rs=typed&term_meta[]=Moodboards%7Ctyped), or a [Cornell box](https://www.josephcornellbox.com/gallery_menu03.htm), or any other form of representation of your idea 
 - Prepare to show your moodboard, concept map, any other visuals and brief description of project so far 
 - Complete [Self Assessment 1](https://github.com/benedetoula/ideation-prototyping/wiki/Self-Assessments) 
 
