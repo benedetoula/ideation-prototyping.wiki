@@ -9,10 +9,10 @@
 
 #### Assignments for next class: 
 - Read [Module 1](http://teaching.polishedsolid.com/ip/mod1/content/index.html) 
-- Read X 
+- Read this [article on the Creative Process](https://medium.com/digital-experience-design/how-to-apply-a-design-thinking-hcd-ux-or-any-creative-process-from-scratch-b8786efbf812)  
 - Set up the [Process Website](https://github.com/benedetoula/ideation-prototyping/wiki/Process-Websites)
 - Chose the [Creative Input or Output](https://github.com/benedetoula/ideation-prototyping/wiki/Creative-Input-or-Output) 
-- Draft a list of ideas/topics you are interested in exploring
+- Write a list of ideas/topics you are interested in exploring this semester and post it onto your Process Website
 
 ## Class 2: Brainstorming & Ideating - 9/13
 
