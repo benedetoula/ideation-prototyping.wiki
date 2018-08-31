@@ -3,16 +3,16 @@
 - Getting to know each other 
 - Overview of the course and the syllabus 
 - Overview of the assignments 
-- Talk about the Creative Process and its phases
-- In class hands-on exercise - Design thinking workshop 
-- Hotwash about the exercise   
+- Talk about the project development process and its phases
+- In class hands-on exercise: Design thinking workshop 
+- Discussion about the exercise   
 
 #### Assignments for next class: 
-- Read Module 1 
-- Creative input output assignment 
-- readings on project development 
-- list of ideas / topics you are interested in 
-
+- Read [Module 1](http://teaching.polishedsolid.com/ip/mod1/content/index.html) 
+- Read X 
+- Set up the Process Website
+- Chose the Creative Input or Output 
+- Draft a list of ideas/topics you are interested in exploring
 
 ## Class 2: Brainstorming & Ideating - 9/13
 
