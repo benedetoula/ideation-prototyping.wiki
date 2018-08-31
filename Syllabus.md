@@ -202,7 +202,7 @@ _The following list of required media may be incomplete and is subject to change
 * Writing for Visual Thinkers: A Guide for Artists and Designers by Andrea Marks. 
 
 ## Additional Resources
-See Appendix - add link
+[See Appendix](https://github.com/benedetoula/ideation-prototyping/wiki/Additional-Resources)
 
 ## Technology Use in Class
 Laptop computers and other mobile devices are invaluable tools for artists, designers, and students when used responsibly. However, this technology can also be incredibly distracting, especially in the classroom. When in class, you may use your laptops and other devices for any activities pertaining to the course: taking notes, researching material relevant to our readings and discussions, doing homework, making class presentations, etc. However, the following uses are unacceptable: checking email, instant messaging, texting, using social networking sites such as facebook, etc. Also, during class screenings, your laptops should not be used.
