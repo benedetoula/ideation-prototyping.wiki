@@ -38,6 +38,8 @@ In this class, we will investigate and explore the creative process in order to 
 
 Prerequisite: None
 
+For a breakdown of the weekly class content and weekly class assignments visit the wiki page called [Class Schedule](https://github.com/benedetoula/ideation-prototyping/wiki/Class-Schedule). 
+
 ### Course Goals
 
 * Develop conceptual thinking skills to generate ideas and content in order to solve problems or create opportunities. 
