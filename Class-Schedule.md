@@ -101,7 +101,7 @@
 ## Class 10: Refining - 11/8 
 
 - In class watch Creative Process
-- In class user testing 
+- In class user-testing 
 - Discuss finishing 
 #### Assignments due next class: 
 - Watch [Finished Not Perfect](https://www.youtube.com/watch?v=lRtV-ugIT0k)
@@ -110,12 +110,12 @@
 
 - In class watch Creative Process
 - Special topics and techniques for finishing your prototypes 
-- packaging things 
-- narrative 
+- Packaging things and wrapping up 
+- Talk about narrative 
 #### Assignments due next class: 
 - Watch [Ira Glass on storytelling (all 4 parts)](https://www.youtube.com/watch?v=5pFI9UuC_fc&list=PLE108783228F1E008) 
 - Write a response to Ira Glass on Storytelling and post on your Process Website. _Do not write a summary. In other words, do not regurgitate what he says. Discuss any epiphanies or insights that occurred while watching, how it reflects your own process (or does not and why) or how it will inform or change your own process (or will not and why)._
-- Bust ass 
+- Work on your Final Project 
 
 ## No Class - 11/22  
 
@@ -123,22 +123,23 @@
 - In class watch Creative Process
 - Talk about storytelling 
 - Process documentation 
-- Things you will carry with you discussion in class 
-- selling your project 
+- Discuss in class the things you learned that you will carry with you 
+- Selling your project 
 #### Assignments due next class: 
-- project development
-- presentation draft 
-- materials for meetings 
-- compile a list of lessons learned 
- 
+- Continue working on Final Project
+- Draft of presentation 
+- Organize materials for our one-on-one meeting
+- Compile a list of lessons learned 
+
 ## Class 13: One-on-Ones - 12/6  
 
 - In class watch Creative Process
-- one on ones 
+- Work in class on Final Project and Presentation
+- One-on-ones with me 
 #### Assignments due next class: 
 - Complete [Self Assessment 3](https://github.com/benedetoula/ideation-prototyping/wiki/Self-Assessments) 
 
-
 ## Class 14: Presenting - 12/13  
 - Final Presentations 
-- Wrap up all documentation 
+#### Assignments: 
+- Wrap up all documentation and tie all loose ends 
