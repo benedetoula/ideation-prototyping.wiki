@@ -125,10 +125,10 @@ Your final grade will be based on a synthesis of quantitative & qualitative rubr
 
 * 5% [Concept Map](https://github.com/benedetoula/ideation-prototyping/wiki/Concept-Map)
 * 5% [Personal Inventory](https://github.com/benedetoula/ideation-prototyping/wiki/Personal-Inventory)
-* 5% (2.5% each) Self Assessments 
+* 5% (2.5% each) [Self Assessments](https://github.com/benedetoula/ideation-prototyping/wiki/Self-Assessments) 
 * 10% [Creative Input/Output](https://github.com/benedetoula/ideation-prototyping/wiki/Creative-Input-or-Output)  
 * 10% [Creative Process Video Documentary and Annotated Bibliography](https://github.com/benedetoula/ideation-prototyping/wiki/Creative-Process) 
-* 15% Participation
+* 15% Showing up (and Participating)
 * 15% [Process Website & Documentation](https://github.com/benedetoula/ideation-prototyping/wiki/Process-Websites)
 * 15% [Midterm Project](https://github.com/benedetoula/ideation-prototyping/wiki/Midterm-and-Final-Project) 
 * 20% [Final Project](https://github.com/benedetoula/ideation-prototyping/wiki/Midterm-and-Final-Project) 
