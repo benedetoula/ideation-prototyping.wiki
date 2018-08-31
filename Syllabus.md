@@ -113,7 +113,7 @@ There will be separate group and individual exercises and projects that require 
 *   Framing and positioning
 *   Storytelling, engaging, communicating, selling
 
-## Evaluation & Grading
+## What's Expected of You & Grading
 
 * All work assigned will be completed and delivered on the due date, otherwise you will receive a failing grade for that assignment. In other words, late work will not be accepted.
 * Makeup assignments are only available when discussed with and approved by the instructor in advance of the due date.
@@ -153,13 +153,25 @@ Your final grade will be based on a synthesis of quantitative & qualitative rubr
 * Also needless to say, **you need to be on time**. Consistent lateness will affect your grade. Contact the professor IN ADVANCE if you will not be in class or will be coming late to class. 
 * Attendance is absolutely mandatory for the midterm and final presentations / critiques.
 
-### REQUIRED SUPPLIES
+## Projects & Assignments
+
+### Assignments
+* Creative Input or Output
+* Creative Process (Video Documentary & Annotated Bibliography)
+* Personal Inventory
+* Concept Map
+* Process Website
+* Self Assessments
+
+### Projects
+* Midterm & Final Project (could be Future Dystopia/Utopia Project or a product of your own imagination)
+
+## Materials Needed for Class 
 *   A Notebook or Sketchbook (Analog or Digital (i.e. Evernote, Paper by FiftyThree, etc.))
 *   Digital Camera (You can also use a smart phone.)
 *   Digital Storage (Thumb Drives or External Hard Drive, Laptop, etc)
 
-### REQUIRED READINGS
-
+### Readings 
 _The following list of required readings may be incomplete and is subject to change. Please see the course website for updates._
 
 * Brown, Sunni. [The Miseducation of the Doodle](http://www.alistapart.com/articles/the-miseducation-of-the-doodle/) A List Apart. January 25, 2011.
@@ -168,8 +180,11 @@ _The following list of required readings may be incomplete and is subject to cha
 * Trollbäck, Jakob. [One Designer Shares: How to Use Design to Tell a Story](http://www.howdesign.com/article/storytelling/) HOW Design. 23 Jan. 2008. 
 * [IDEO’s Human-centered Design Toolkit](http://www.designkit.org/resources/1) (available free online)
 
+### Suggested Books
+* AIGA’s Ethnography Primer (available free online) 
+* Writing for Visual Thinkers: A Guide for Artists and Designers by Andrea Marks. 
 
-### REQUIRED MEDIA
+### Must Watch 
 _The following list of required media may be incomplete and is subject to change. Please see the course website for updates._
 
 * [Everything Is A Remix](http://everythingisaremix.info/watch-the-series)
@@ -177,33 +192,8 @@ _The following list of required media may be incomplete and is subject to change
 * [Metal Gear Solid Documentary: Watch The Making of a Hollywood Game](https://youtu.be/eJVYND_YRx8) 
 * [Metal Gear Solid Documentary: Hideo Kojima's Gene](https://youtu.be/2nM7TLbs6fE)
 
-### Required Supplies
-A Notebook or Sketchbook (Analog or Digital (i.e. Evernote, Paper by FiftyThree, etc.)) 
-Digital Camera (You can also use a smart phone.) 
-Digital Storage (Thumb Drives or External Hard Drive, Laptop, etc) 
-Additional materials TBD  
-Required Books
-AIGA’s Ethnography Primer (available free online) 
-IDEO’s Human-centered Design Toolkit (available free online) 
-Writing for Visual Thinkers: A Guide for Artists and Designers by Andrea Marks. 
-
 ## Additional Resources
 See Appendix - add link
-
-## Projects & Assignments
-
-### Assignments
-* Constant Input Choices
-* Personal Inventory
-* Input Map
-* Process Website
-* Project Evolution Timeline
-* Notebook or Sketchbook
-* Self Assessments
-
-### Projects
-* Creative Process (Video Documentary & Annotated Bibliography)
-* Longer term project (could be Future Dystopia/Utopia Project or a product of your own imagination)
 
 ## Course Policies
 As an instructor and part of NYU, I am committed to maintaining a positive learning environment where people can safely ask questions, engage in thoughtful discussion and challenge themselves both academically and creatively.
