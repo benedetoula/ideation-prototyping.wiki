@@ -1,5 +1,4 @@
 #### This Syllabus is a living document and is subject to change! 
-![](https://image.ibb.co/hJttCz/IDEATIONW.jpg)
 ---
 _&quot;I hear and I forget._  
 _I see and I remember._  
@@ -33,6 +32,8 @@ For anything lengthy, personal requests or feedback, please use email to contact
 Call me old school but I still prefer **in person** or **email**! 
 
 ## Course Description
+
+![](https://image.ibb.co/hJttCz/IDEATIONW.jpg)
 
 In this class, we will investigate and explore the creative process in order to generate ideas for art, tech and design projects and/or business endeavors. The course will show how ideation, design research, design thinking and prototyping can inspire, inform, and bring depth to what one ultimately creates. Students will expand their arsenal of design research skills, learn how to think critically about their audience, content, form, and processes, as well as, understand the importance of utilizing more than one research and design strategy.
 
