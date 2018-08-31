@@ -64,7 +64,7 @@ The course will be comprised of lectures, critiques, discussions, readings, scre
 
 Critiques are the best way to articulate your ideas to others and get immediate feedback. The class analyzes and suggests ways to increase the impact of your project. Take notes when your work is being critiqued and do not edit the responses, whether you agree with them or not. Review your critique notes and reflect upon what was said. Ask yourself how you could combine, transform, or expand what you are doing to make your project better. However, resist the temptation to incorporate all suggestions and comments. Only utilize the ones that work for you and your project.
 
-Rules of the Critique:
+_Rules of the Critique:_
 * Be Present and engaged
 * Give Feedback to your classmates
 * Do NOT take feedback personally
@@ -152,6 +152,21 @@ Your final grade will be based on a synthesis of quantitative & qualitative rubr
 * Needless to say, **attendance is mandatory**. Since there is so much technical, conceptual, and design information to absorb, regular attendance is key. You can get away with two excused or one unexcused absence per semester. Additional absences will affect your grade negatively.
 * Also needless to say, **you need to be on time**. Consistent lateness will affect your grade. Contact the professor IN ADVANCE if you will not be in class or will be coming late to class. 
 * Attendance is absolutely mandatory for the midterm and final presentations / critiques.
+
+Work & Requirements
+Attendance
+Attendance is mandatory and will be taken at the beginning of each class.   This class meets for 3 hours and 50 minutes per week. We have a lot of material to go through, so come on time. Students who arrive later than 10 minutes after the class started will be marked late. Students who arrive later than 20 minutes after the beginning of class will be marked absent. If you know in advance that you will not be able to attend a class, email me beforehand.
+
+3 unexcused latenesses = one absence. 
+3 unexcused absences = one grade decrease (e.g. an A becomes an B). 
+More than 3 unexcused absences a student will receive a failing grade.  The full academic calendar is here for your reference.
+Participation
+Participation is imperative in this class. You are expected to engage actively in class discussions, presentations and workshops and class activities. Our class is scheduled late in the day and towards the end of the week, so please come extra prepared each week to pay attention and participate actively in class. Asking questions is highly encouraged. There are no stupid questions; if you have a question, most likely somebody else in the room has the same one.
+
+### Process Website and Documentation of Work
+Documentation of your creative process is an integral part of your creative work; it records the many steps in the creation of a work. This is important because process documentation:
+
+
 
 ## Projects & Assignments
 
