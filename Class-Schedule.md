@@ -35,7 +35,7 @@
 - Opportunities & Gaps 
 - Moodboards  
 
-Assignments: 
+#### Assignments due next class: 
 
 - Readings about sketching 
 - Idea map 
@@ -47,7 +47,7 @@ Assignments:
 - Talk about quick presentation, video and other form of documentation
 - Organizing your initial thoughts 
 
-Assignments: 
+#### Assignments due next class: 
 - prepare to show your moodboard, idea map or other visuals and brief description of project 
 - self assessment 
 
@@ -59,7 +59,7 @@ Assignments:
 - in class get a jump start on quick prototype 
 - talk about rules of critique 
 
-Assignments: 
+#### Assignments due next class: 
 
 - work on a rough prototype 
 - come up with a series of questions for your user testing 
@@ -70,14 +70,14 @@ Assignments:
 - talk about users 
 - talk about personas 
 
-Assignments: 
+#### Assignments due next class: 
 
 - start making a plan of attack to show me when you meet with me next week 
 
 ## Class 7: Planning - 10/18  
 - One on one meetings to discuss plan
 
-Assignments: 
+#### Assignments due next class: 
 - evolution map  
 
 ## Class 8: Presenting - 10/25  
@@ -87,7 +87,7 @@ Assignments:
 - moodobards and other materials 
 - in class work on preso for next week 
 
-Assignments: 
+#### Assignments due next class: 
 - Collect and layout your materials
 - Prepare to present 
 - self assessment 
@@ -101,7 +101,7 @@ SHIFT UP A WEEK
 ## Class 10: Refining - 11/8  
 - more user testing 
 - in class workshop on finishing 
-Assignments: 
+#### Assignments due next class: 
 - Watch finished not perfect
 
 ## Class 11: Finishing - 11/15  
@@ -109,7 +109,7 @@ Assignments:
 - packaging things 
 - narrative 
 
-Assignments:
+#### Assignments due next class: 
 - bust ass 
 
 ## No Class - 11/22  
@@ -120,7 +120,7 @@ Assignments:
 - Things you will carry with you discussion in class 
 - selling your project 
 
-Assignments:
+#### Assignments due next class: 
 - project development
 - presentation draft 
 - materials for meetings 
