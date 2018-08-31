@@ -36,6 +36,7 @@
 - Opportunities & Gaps 
 - In-class drawing exercises 
 - Moodboards, Cornell boxes, etc. 
+- In-class create pairs for the Creative Process Assignment & shortly thereafter a schedule of due dates
  
 #### Assignments due next class: 
 
@@ -65,10 +66,11 @@
 #### Assignments due next class: 
 
 - Work on a rough prototype for very early user testing 
-- Come up with a list of questions you would like to answer during your user testing. Document it on your Process Website 
+- Come up with a list of questions you would like to answer during your user testing. Document it on your Process Website
 
 ## Class 6: User-testing - 10/11  
 
+- In class watch Creative Process 
 - In class user testing / feedback / crit session
 - talk about users 
 - talk about personas 
@@ -78,12 +80,17 @@
 - start making a plan of attack to show me when you meet with me next week 
 
 ## Class 7: Planning - 10/18  
+
+- In class watch Creative Process
+- Work in class
 - One on one meetings to discuss plan
 
 #### Assignments due next class: 
-- evolution map  
+
 
 ## Class 8: Presenting - 10/25  
+
+- In class watch Creative Process
 - Talk about presentation styles 
 - plan of execution 
 - sketches/prototypes
@@ -98,16 +105,22 @@
 SHIFT UP A WEEK 
 
 ## Class 9: Making - 11/1  
+
+- In class watch Creative Process
 - More prototyping techniques 
 - Special topics: sustainability, accessibility, user centered approach 
 
-## Class 10: Refining - 11/8  
+## Class 10: Refining - 11/8 
+ 
+- In class watch Creative Process
 - more user testing 
 - in class workshop on finishing 
 #### Assignments due next class: 
 - Watch finished not perfect
 
 ## Class 11: Finishing - 11/15  
+
+- In class watch Creative Process
 - Special topics and techniques for finishing your prototypes 
 - packaging things 
 - narrative 
@@ -118,6 +131,7 @@ SHIFT UP A WEEK
 ## No Class - 11/22  
 
 ## Class 12: Wrap-up - 11/29 
+- In class watch Creative Process
 - Talk about storytelling 
 - Process documentation 
 - Things you will carry with you discussion in class 
@@ -131,6 +145,7 @@ SHIFT UP A WEEK
  
 ## Class 13: One-on-Ones - 12/6  
 
+- In class watch Creative Process
 - one on ones 
 
 ## Class 14: Presentations - 12/13  
