@@ -84,7 +84,6 @@
 #### Assignments due next class: 
 - Collect and layout your materials
 - Prepare to present 
-- [Self Assessment 2]()
 
 ## Class 7: Presenting - 10/25  
 
@@ -96,6 +95,7 @@
 
 assignments:
 - start making a plan of attack to show me when you meet with me next week 
+- Complete [Self Assessment 2](https://github.com/benedetoula/ideation-prototyping/wiki/Self-Assessments) 
 
 ## Class 8: Planning - 10/18  
 
@@ -157,6 +157,11 @@ SHIFT UP A WEEK
 
 - In class watch Creative Process
 - one on ones 
+#### Assignments due next class: 
+
+
+- Complete [Self Assessment 3](https://github.com/benedetoula/ideation-prototyping/wiki/Self-Assessments) 
+
 
 ## Class 14: Presentations - 12/13  
 - Final Presentations 
