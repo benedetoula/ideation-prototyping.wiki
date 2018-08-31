@@ -1,3 +1,5 @@
+![](https://image.ibb.co/mJr25K/IDEATION.jpg)
+
 ## Class 1: Introduction - 9/6 
  
 - Getting to know each other 
