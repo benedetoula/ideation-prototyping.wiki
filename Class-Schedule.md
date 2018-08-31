@@ -11,7 +11,7 @@
 - Read [Module 1](http://teaching.polishedsolid.com/ip/mod1/content/index.html) 
 - Read X 
 - Set up the [Process Website](https://github.com/benedetoula/ideation-prototyping/wiki/Process-Websites)
-- Chose the [Creative Input or Output]() 
+- Chose the [Creative Input or Output](https://github.com/benedetoula/ideation-prototyping/wiki/Creative-Input-or-Output) 
 - Draft a list of ideas/topics you are interested in exploring
 
 ## Class 2: Brainstorming & Ideating - 9/13
