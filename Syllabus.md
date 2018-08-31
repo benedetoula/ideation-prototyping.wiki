@@ -123,14 +123,15 @@ Your final grade will be based on a synthesis of quantitative & qualitative rubr
  
 ### Quantitative Grading Overview
 
-* Participation and Attendance 
-* Creative process (Video and Annotated Bibliography) 
-* Creative Input/Output 
-* Input Map
-* Process Website & Documentation
-* Self Assessments 
-* Midterm Project 
-* Final Project 
+* 5% Concept Map
+* 5% Personal Inventory
+* 5% (2.5% each) Self Assessments 
+* 10% Creative Input/Output  
+* 10% Creative Process Video Documentary and Annotated Bibliography 
+* 15% Participation
+* 15% Process Website & Documentation
+* 15% Midterm Project 
+* 20% Final Project 
 
 ### Qualitative Grading Overview
 
