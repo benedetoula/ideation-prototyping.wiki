@@ -38,10 +38,10 @@
  
 #### Assignments due next class: 
 
-- Read [Module 3](http://teaching.polishedsolid.com/ip/mod3/content/index.html) 
+- Read [Module 3](http://teaching.polishedsolid.com/ip/mod3/content/index.html)
 - Read [Sketching: the Visual Thinking Power Tool](http://www.alistapart.com/articles/sketching-the-visual-thinking-power-tool/) and [The Miseducation of the Doodle](http://www.alistapart.com/articles/the-miseducation-of-the-doodle/)
 - Write a short and clear one paragraph description of your project idea
-- Create a [Moodboard](https://www.pinterest.com/search/pins/?q=Moodboards&rs=typed&term_meta[]=Moodboards%7Ctyped), or a [Cornell box](https://www.josephcornellbox.com/gallery_menu03.htm), or any other form of representation of your current idea 
+- [Concept map]() 
   
 ## Class 4: Communicating Ideas - 9/27  
 - In-class review of assignments & discussion
@@ -50,7 +50,8 @@
 - In-class start organizing your thoughts 
 
 #### Assignments due next class: 
-- Concept map 
+
+- Create a [Moodboard](https://www.pinterest.com/search/pins/?q=Moodboards&rs=typed&term_meta[]=Moodboards%7Ctyped), or a [Cornell box](https://www.josephcornellbox.com/gallery_menu03.htm), or any other form of representation of your current idea 
 - Prepare to show your moodboard, concept map, any other visuals and brief description of project so far 
 - Complete [Self Assessment 1](https://github.com/benedetoula/ideation-prototyping/wiki/Self-Assessments) 
 
