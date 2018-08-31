@@ -76,40 +76,32 @@
 - In class watch Creative Process 
 - In class user-testing and collect feedback 
 - Discuss users & personas 
-- in class work on preso for next week 
-
-
-#### Assignments due next class: 
+- Talk about presentation styles 
+- In class work on presentation deck for next week 
 
 #### Assignments due next class: 
-- Collect and layout your materials
+- Collect and layout your ideas, thoughts and materials
 - Prepare to present 
 
 ## Class 7: Presenting - 10/25  
 
 - In class watch Creative Process
-- Talk about presentation styles 
-- plan of execution 
-- sketches/prototypes
-- moodobards and other materials 
+- In class Midterm Project showcase 
+- Talk about plans moving forward  
 
-assignments:
-- start making a plan of attack to show me when you meet with me next week 
+#### Assignments due next class: 
+- Make a plan of attack on how to develop your project for the rest of the semester. Bring the plan and any other material with you when you meet with me next week 
 - Complete [Self Assessment 2](https://github.com/benedetoula/ideation-prototyping/wiki/Self-Assessments) 
 
 ## Class 8: Planning - 10/18  
 
 - In class watch Creative Process
-- Work in class
-- One on one meetings to discuss plan for midterm project 
+- Work on your projects in class
+- One on one meetings to discuss plan for Final Project 
 
 #### Assignments due next class: 
 
 
-
-
-
-SHIFT UP A WEEK 
 
 ## Class 9: Making - 11/1  
 
@@ -158,7 +150,6 @@ SHIFT UP A WEEK
 - In class watch Creative Process
 - one on ones 
 #### Assignments due next class: 
-
 
 - Complete [Self Assessment 3](https://github.com/benedetoula/ideation-prototyping/wiki/Self-Assessments) 
 
