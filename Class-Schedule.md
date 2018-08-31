@@ -23,6 +23,7 @@
 
 #### Assignments due next class: 
 - Read [Module 2](http://teaching.polishedsolid.com/ip/mod2/content/index.html) 
+- Read [Sketching: the Visual Thinking Power Tool](http://www.alistapart.com/articles/sketching-the-visual-thinking-power-tool/) and [The Miseducation of the Doodle](http://www.alistapart.com/articles/the-miseducation-of-the-doodle/)
 - Watch [Everything Is A Remix](http://everythingisaremix.info/watch-the-series) 
 - Write a response with your reactions to the videos on your Process Website 
 - [Personal Inventory](https://github.com/benedetoula/ideation-prototyping/wiki/Personal-Inventory)  
@@ -38,8 +39,7 @@
  
 #### Assignments due next class: 
 
-- Read [Module 3](http://teaching.polishedsolid.com/ip/mod3/content/index.html)
-- Read [Sketching: the Visual Thinking Power Tool](http://www.alistapart.com/articles/sketching-the-visual-thinking-power-tool/) and [The Miseducation of the Doodle](http://www.alistapart.com/articles/the-miseducation-of-the-doodle/)
+- Read [Module 3](http://teaching.polishedsolid.com/ip/mod3/content/index.html) and [Module 4](http://teaching.polishedsolid.com/ip/mod4/content/index.html)
 - Write a short and clear one paragraph description of your project idea
 - [Concept map]() 
   
