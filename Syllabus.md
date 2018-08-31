@@ -1,4 +1,4 @@
-#### This Syllabus is a living document and subject to change! 
+#### This Syllabus is a living document and is subject to change! 
 
 ---
 _&quot;I hear and I forget._  
