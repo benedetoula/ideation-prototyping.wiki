@@ -49,7 +49,7 @@
 - In class start organizing your thoughts 
 #### Assignments due next class: 
 - Create a [Moodboard](https://www.pinterest.com/search/pins/?q=Moodboards&rs=typed&term_meta[]=Moodboards%7Ctyped), or a [Cornell box](https://www.josephcornellbox.com/gallery_menu03.htm), or any other form of representation of your idea 
-- Prepare to show your moodboard, concept map, any other visuals and brief description of project so far 
+- Prepare to show your moodboard, concept map, any other visuals and brief description of project so far in a 5 in class minute presentation next week
 - Complete [Self Assessment 1](https://github.com/benedetoula/ideation-prototyping/wiki/Self-Assessments) 
 
 ## Class 5: Prototyping - 10/4  
