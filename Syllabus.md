@@ -119,6 +119,21 @@ There will be separate group and individual exercises and projects that require 
 * Makeup assignments are only available when discussed with and approved by the instructor in advance of the due date.
 * Each student will be judged on the commitment, fearlessness, and continuous improvement that their work shows. Incomplete or unsatisfactory work will receive a failing grade.
 
+### Attendance
+
+* Needless to say, **attendance is mandatory**. Since there is so much technical, conceptual, and design information to absorb, regular attendance is key. You can get away with two excused or one unexcused absence per semester. Additional absences will affect your grade negatively.
+* Also needless to say, **you need to be on time**. Consistent lateness will affect your grade. Contact the professor IN ADVANCE if you will not be in class or will be coming late to class. 
+* Attendance is absolutely mandatory for the midterm and final presentations / critiques.
+
+Attendance is mandatory and will be taken at the beginning of each class.   This class meets for 3 hours and 50 minutes per week. We have a lot of material to go through, so come on time. Students who arrive later than 10 minutes after the class started will be marked late. Students who arrive later than 20 minutes after the beginning of class will be marked absent. If you know in advance that you will not be able to attend a class, email me beforehand.
+
+3 unexcused latenesses = one absence. 
+3 unexcused absences = one grade decrease (e.g. an A becomes an B). 
+More than 3 unexcused absences a student will receive a failing grade.  The full academic calendar is here for your reference.
+
+### Participation
+Participation is imperative in this class. You are expected to engage actively in class discussions, presentations and workshops and class activities. Our class is scheduled late in the day and towards the end of the week, so please come extra prepared each week to pay attention and participate actively in class. Asking questions is highly encouraged. There are no stupid questions; if you have a question, most likely somebody else in the room has the same one.
+
 Your final grade will be based on a synthesis of quantitative & qualitative rubrics:
  
 ### Quantitative Grading Overview
@@ -146,27 +161,6 @@ Your final grade will be based on a synthesis of quantitative & qualitative rubr
 *   **D+ Poor Work** (but passing)
 *   **D Inadequate** (Deficient, but passing)
 *   **F Unacceptable** (The performance and/or attendance of the student has failed course requirements.) 
-
-### Attendance
-
-* Needless to say, **attendance is mandatory**. Since there is so much technical, conceptual, and design information to absorb, regular attendance is key. You can get away with two excused or one unexcused absence per semester. Additional absences will affect your grade negatively.
-* Also needless to say, **you need to be on time**. Consistent lateness will affect your grade. Contact the professor IN ADVANCE if you will not be in class or will be coming late to class. 
-* Attendance is absolutely mandatory for the midterm and final presentations / critiques.
-
-Work & Requirements
-Attendance
-Attendance is mandatory and will be taken at the beginning of each class.   This class meets for 3 hours and 50 minutes per week. We have a lot of material to go through, so come on time. Students who arrive later than 10 minutes after the class started will be marked late. Students who arrive later than 20 minutes after the beginning of class will be marked absent. If you know in advance that you will not be able to attend a class, email me beforehand.
-
-3 unexcused latenesses = one absence. 
-3 unexcused absences = one grade decrease (e.g. an A becomes an B). 
-More than 3 unexcused absences a student will receive a failing grade.  The full academic calendar is here for your reference.
-Participation
-Participation is imperative in this class. You are expected to engage actively in class discussions, presentations and workshops and class activities. Our class is scheduled late in the day and towards the end of the week, so please come extra prepared each week to pay attention and participate actively in class. Asking questions is highly encouraged. There are no stupid questions; if you have a question, most likely somebody else in the room has the same one.
-
-### Process Website and Documentation of Work
-Documentation of your creative process is an integral part of your creative work; it records the many steps in the creation of a work. This is important because process documentation:
-
-
 
 ## Projects & Assignments
 
