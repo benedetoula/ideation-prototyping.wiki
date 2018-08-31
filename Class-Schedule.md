@@ -49,7 +49,7 @@
 - In class review of assignments & discussion
 - Discuss sketching and other visual communication tools 
 - Talk about presentations, video and other forms of documentation
-- Discuss Midterm & Final Projects
+- Discuss [Midterm & Final Project](https://github.com/benedetoula/ideation-prototyping/wiki/Midterm-and-Final-Project)
 - In class start organizing your thoughts 
 
 #### Assignments due next class: 
@@ -91,29 +91,31 @@
 
 #### Assignments due next class: 
 - Make a plan of attack on how to develop your project for the rest of the semester. Bring the plan and any other material with you when you meet with me next week 
-- Complete [Self Assessment 2](https://github.com/benedetoula/ideation-prototyping/wiki/Self-Assessments) 
 
 ## Class 8: Planning - 10/18  
 
 - In class watch Creative Process
 - Work on your projects in class
-- One on one meetings to discuss plan for Final Project 
+- One-on-one meetings to discuss plan for Final Project 
 
 #### Assignments due next class: 
-
-
+- Complete [Self Assessment 2](https://github.com/benedetoula/ideation-prototyping/wiki/Self-Assessments) 
 
 ## Class 9: Making - 11/1  
 
 - In class watch Creative Process
 - More prototyping techniques 
-- Special topics: sustainability, accessibility, user centered approach 
+- Special topics: sustainability, accessibility, user-centered approach 
+
+#### Assignments due next class: 
+- Work on your prototypes 
 
 ## Class 10: Refining - 11/8 
  
 - In class watch Creative Process
-- more user testing 
-- in class workshop on finishing 
+- In class user testing 
+- Discuss finishing 
+
 #### Assignments due next class: 
 - Watch finished not perfect
 
