@@ -41,7 +41,7 @@
 
 - Read [Module 3](http://teaching.polishedsolid.com/ip/mod3/content/index.html) and [Module 4](http://teaching.polishedsolid.com/ip/mod4/content/index.html)
 - Write a short and clear one paragraph description of your project idea
-- [Concept map](https://github.com/benedetoula/ideation-prototyping/wiki/Concept-Map) 
+- [Concept Map](https://github.com/benedetoula/ideation-prototyping/wiki/Concept-Map) 
   
 ## Class 4: Communicating Ideas - 9/27  
 - In-class review of assignments & discussion
@@ -56,17 +56,16 @@
 - Complete [Self Assessment 1](https://github.com/benedetoula/ideation-prototyping/wiki/Self-Assessments) 
 
 ## Class 5: Prototyping - 10/4  
-- Quick 5 minute presentations
-- Talk about breaking projects up into smaller chunks 
-- Maker space tour 
+- In-class Quick 5 minute presentations
+- Discuss breaking projects up into smaller chunks 
+- Tour of Tandon Makerspace 
 - Talk about rapid prototyping 
-- in class get a jump start on quick prototype 
-- talk about rules of critique 
+- In-class quick prototyping exercise
 
 #### Assignments due next class: 
 
-- work on a rough prototype 
-- come up with a series of questions for your user testing 
+- Work on a rough prototype for very early user testing 
+- Come up with a list of questions you would like to answer during your user testing. Document it on your Process Website 
 
 ## Class 6: User-testing - 10/11  
 
