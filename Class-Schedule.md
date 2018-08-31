@@ -22,10 +22,10 @@
 - Discuss initial research (e.g. collecting, obsessing, hoarding, remixing)  
 
 #### Assignments due next class: 
-- Watch everything is a remix 
-- And write a response with your reactions on your Process Website 
-- Personal inventory? or Concept map  
-- Read Module 2 
+- Read [Module 2](http://teaching.polishedsolid.com/ip/mod2/content/index.html) 
+- Watch [Everything Is A Remix](http://everythingisaremix.info/watch-the-series) 
+- Write a response with your reactions to the videos, on your Process Website 
+- Personal Inventory  
 
 ## Class 3: Researching - 9/20  
 
@@ -37,8 +37,10 @@
 
 #### Assignments due next class: 
 
-- Readings about sketching 
-- Idea map 
+- Readings about sketching
+Rohde, Mike. “Sketching: the Visual Thinking Power Tool.” A List Apart. January 25, 2011.
+Brown, Sunni. “The Miseducation of the Doodle.” A List Apart. January 25, 2011. 
+- Concept map 
 - one paragraph description of your project
 - Make a moodboard / Cornell box / Collage of your space 
   
