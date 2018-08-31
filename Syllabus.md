@@ -177,6 +177,16 @@ _The following list of required media may be incomplete and is subject to change
 * [Metal Gear Solid Documentary: Watch The Making of a Hollywood Game](https://youtu.be/eJVYND_YRx8) 
 * [Metal Gear Solid Documentary: Hideo Kojima's Gene](https://youtu.be/2nM7TLbs6fE)
 
+### Required Supplies
+A Notebook or Sketchbook (Analog or Digital (i.e. Evernote, Paper by FiftyThree, etc.)) 
+Digital Camera (You can also use a smart phone.) 
+Digital Storage (Thumb Drives or External Hard Drive, Laptop, etc) 
+Additional materials TBD  
+Required Books
+AIGA’s Ethnography Primer (available free online) 
+IDEO’s Human-centered Design Toolkit (available free online) 
+Writing for Visual Thinkers: A Guide for Artists and Designers by Andrea Marks. 
+
 ## Additional Resources
 See Appendix - add link
 
