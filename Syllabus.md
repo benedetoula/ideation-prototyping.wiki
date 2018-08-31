@@ -183,10 +183,8 @@ Your final grade will be based on a synthesis of quantitative & qualitative rubr
 _The following list of required readings may be incomplete and is subject to change. Please see the course website for updates._
 
 * Brown, Sunni. [The Miseducation of the Doodle](http://www.alistapart.com/articles/the-miseducation-of-the-doodle/) A List Apart. January 25, 2011.
-* Peavey, Fran. [Strategic Questioning: An approach to creating personal and social change](https://www.context.org/iclib/ic40/peavey/) In Context, Spring 1995. 
 * Rohde, Mike. [Sketching: the Visual Thinking Power Tool](http://www.alistapart.com/articles/sketching-the-visual-thinking-power-tool/) A List Apart. January 25, 2011. 
-* Trollbäck, Jakob. [One Designer Shares: How to Use Design to Tell a Story](http://www.howdesign.com/article/storytelling/) HOW Design. 23 Jan. 2008. 
-* [IDEO’s Human-centered Design Toolkit](http://www.designkit.org/resources/1) (available free online)
+* Peavey, Fran. [Strategic Questioning: An approach to creating personal and social change](https://www.context.org/iclib/ic40/peavey/) In Context, Spring 1995. 
 
 ### Must Watch 
 _The following list of required media may be incomplete and is subject to change. Please see the course website for updates._
@@ -196,7 +194,8 @@ _The following list of required media may be incomplete and is subject to change
 * [Metal Gear Solid Documentary: Watch The Making of a Hollywood Game](https://youtu.be/eJVYND_YRx8) 
 * [Metal Gear Solid Documentary: Hideo Kojima's Gene](https://youtu.be/2nM7TLbs6fE)
 
-### Suggested Books
+### Suggested Readings
+* [IDEO’s Human-centered Design Toolkit](http://www.designkit.org/resources/1) (available free online)
 * AIGA’s Ethnography Primer (available free online) 
 * Writing for Visual Thinkers: A Guide for Artists and Designers by Andrea Marks. 
 
