@@ -1,7 +1,5 @@
 #### This Syllabus is a living document and is subject to change! 
-
-![v](https://drive.google.com/file/d/1t23-6-DjzU5Imot4zwYzuCs0Dm5COLwf/view?usp=sharing)
-
+![](https://image.ibb.co/mJr25K/IDEATION.jpg)
 ---
 _&quot;I hear and I forget._  
 _I see and I remember._  
