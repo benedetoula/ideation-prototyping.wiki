@@ -76,33 +76,38 @@
 - In class watch Creative Process 
 - In class user-testing and collect feedback 
 - Discuss users & personas 
+- in class work on preso for next week 
+
 
 #### Assignments due next class: 
 
-- start making a plan of attack to show me when you meet with me next week 
-
-## Class 7: Planning - 10/18  
-
-- In class watch Creative Process
-- Work in class
-- One on one meetings to discuss plan
-
 #### Assignments due next class: 
+- Collect and layout your materials
+- Prepare to present 
+- [Self Assessment 2]()
 
-
-## Class 8: Presenting - 10/25  
+## Class 7: Presenting - 10/25  
 
 - In class watch Creative Process
 - Talk about presentation styles 
 - plan of execution 
 - sketches/prototypes
 - moodobards and other materials 
-- in class work on preso for next week 
+
+assignments:
+- start making a plan of attack to show me when you meet with me next week 
+
+## Class 8: Planning - 10/18  
+
+- In class watch Creative Process
+- Work in class
+- One on one meetings to discuss plan for midterm project 
 
 #### Assignments due next class: 
-- Collect and layout your materials
-- Prepare to present 
-- self assessment 
+
+
+
+
 
 SHIFT UP A WEEK 
 
