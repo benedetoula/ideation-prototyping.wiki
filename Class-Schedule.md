@@ -4,14 +4,14 @@
 - Overview of the course and the syllabus 
 - Overview of the assignments 
 - Talk about the project development process and its phases
-- In class hands-on exercise: Design thinking workshop 
+- In class hands-on exercise: Design Thinking workshop 
 - Discussion about the exercise   
 
 #### Assignments due next class: 
 - Read [Module 1](http://teaching.polishedsolid.com/ip/mod1/content/index.html) 
 - Read this [article on the Creative Process](https://medium.com/digital-experience-design/how-to-apply-a-design-thinking-hcd-ux-or-any-creative-process-from-scratch-b8786efbf812)  
 - Set up the [Process Website](https://github.com/benedetoula/ideation-prototyping/wiki/Process-Websites)
-- Chose the [Creative Input or Output](https://github.com/benedetoula/ideation-prototyping/wiki/Creative-Input-or-Output) 
+- Choose the [Creative Input or Output](https://github.com/benedetoula/ideation-prototyping/wiki/Creative-Input-or-Output) 
 - Write a list of ideas/topics you are interested in exploring this semester and post it onto your Process Website
 
 ## Class 2: Brainstorming - 9/13
@@ -20,7 +20,6 @@
 - Talk about generating new ideas 
 - In-class Brainstorming exercise
 - Discuss initial research (e.g. collecting, obsessing, hoarding, remixing)  
-- In-class drawing exercise 
 
 #### Assignments due next class: 
 - Read [Module 2](http://teaching.polishedsolid.com/ip/mod2/content/index.html) 
@@ -30,29 +29,30 @@
 
 ## Class 3: Researching - 9/20  
 
-- Discuss assignments for this week 
+- In-class review of assignments & discussion
 - Dig deeper: literary review & other search tools 
 - Competitive analysis, aka what else is out there? 
 - Opportunities & Gaps 
-- Moodboards  
-
+- In-class drawing exercises 
+- Moodboards, Cornell boxes, etc. 
+ 
 #### Assignments due next class: 
 
-- Readings about sketching
-Rohde, Mike. “Sketching: the Visual Thinking Power Tool.” A List Apart. January 25, 2011.
-Brown, Sunni. “The Miseducation of the Doodle.” A List Apart. January 25, 2011. 
-- Concept map 
-- one paragraph description of your project
-- Make a moodboard / Cornell box / Collage of your space 
+- Read [Module 3](http://teaching.polishedsolid.com/ip/mod3/content/index.html) 
+- Read [Sketching: the Visual Thinking Power Tool](http://www.alistapart.com/articles/sketching-the-visual-thinking-power-tool/) and [The Miseducation of the Doodle](http://www.alistapart.com/articles/the-miseducation-of-the-doodle/)
+- Write a short and clear one paragraph description of your project idea
+- Create a [Moodboard](https://www.pinterest.com/search/pins/?q=Moodboards&rs=typed&term_meta[]=Moodboards%7Ctyped), or a [Cornell box](https://www.josephcornellbox.com/gallery_menu03.htm), or any other form of representation of your current idea 
   
 ## Class 4: Communicating Ideas - 9/27  
-- Discuss sketching and visualizing and other visual communication tools 
-- Talk about quick presentation, video and other form of documentation
-- Organizing your initial thoughts 
+- In-class review of assignments & discussion
+- Discuss sketching and other visual communication tools 
+- Talk about presentations, video and other forms of documentation
+- In-class start organizing your thoughts 
 
 #### Assignments due next class: 
-- prepare to show your moodboard, idea map or other visuals and brief description of project 
-- self assessment 
+- Concept map 
+- Prepare to show your moodboard, concept map, any other visuals and brief description of project so far 
+- Complete [Self Assessment 1]() 
 
 ## Class 5: Prototyping - 10/4  
 - Quick 5 minute presentations
