@@ -123,15 +123,14 @@ Your final grade will be based on a synthesis of quantitative & qualitative rubr
  
 ### Quantitative Grading Overview
 
-*   5% [Input Map](input_map.md)
-*   2.5% [Project Evolution Timeline](evolution_timeline.md)
-*   2.5% [Self Assessments](self_assessments.md) (2.5% each)
-*   5% Museum or gallery visit, talk, or meetup
-*   10% [Notebook or Sketchbook](notebook_or_sketchbook.md)
-*   10% [Constant Input Choices](constant_input_choices.md)
-*   15% [Process Website](process_website.md)
-*   20% [Future Dystopia / Utopia Project](future.md)
-*   30% [Creative Process Annotated Bibliography & Video Documentary](creative_process.md)
+* Participation and Attendance 
+* Creative process (Video and Annotated Bibliography) 
+* Creative Input/Output 
+* Input Map
+* Process Website & Documentation
+* Self Assessments 
+* Midterm Project 
+* Final Project 
 
 ### Qualitative Grading Overview
 
