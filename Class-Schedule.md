@@ -7,28 +7,27 @@
 - In class hands-on exercise: Design thinking workshop 
 - Discussion about the exercise   
 
-#### Assignments for next class: 
+#### Assignments due next class: 
 - Read [Module 1](http://teaching.polishedsolid.com/ip/mod1/content/index.html) 
 - Read this [article on the Creative Process](https://medium.com/digital-experience-design/how-to-apply-a-design-thinking-hcd-ux-or-any-creative-process-from-scratch-b8786efbf812)  
 - Set up the [Process Website](https://github.com/benedetoula/ideation-prototyping/wiki/Process-Websites)
 - Chose the [Creative Input or Output](https://github.com/benedetoula/ideation-prototyping/wiki/Creative-Input-or-Output) 
 - Write a list of ideas/topics you are interested in exploring this semester and post it onto your Process Website
 
-## Class 2: Brainstorming & Ideating - 9/13
+## Class 2: Brainstorming - 9/13
 
-- Review of assignments / in class discussion
-- talk about Idea generation discussion 
-- whiteboard / visualize it with them 
-- Brainstorming exercise in class 
-- Discuss methods for this phase, including collecting, obsessing, hoarding, remixing 
+- In-class review of assignments & discussion
+- Talk about generating new ideas 
+- In-class Brainstorming exercise
+- Discuss initial research (e.g. collecting, obsessing, hoarding, remixing)  
 
-Assignments: 
-- watch everything is a remix 
-- writing response / reactions 
-- Personal inventory? or Input map  
+#### Assignments due next class: 
+- Watch everything is a remix 
+- And write a response with your reactions on your Process Website 
+- Personal inventory? or Concept map  
 - Read Module 2 
 
-## Class 3: Research & Analysis - 9/20  
+## Class 3: Researching - 9/20  
 
 - Discuss assignments for this week 
 - Dig deeper: literary review & other search tools 
