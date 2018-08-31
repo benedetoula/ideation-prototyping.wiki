@@ -7,7 +7,7 @@
 - In class hands-on exercise - Design thinking workshop 
 - Hotwash about the exercise   
 
-Assignments for next class: 
+#### Assignments for next class: 
 - Read Module 1 
 - Creative input output assignment 
 - readings on project development 
