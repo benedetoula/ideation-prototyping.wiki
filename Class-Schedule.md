@@ -6,7 +6,6 @@
 - Talk about the project development process and its phases
 - In class hands-on exercise: Design Thinking workshop 
 - Discussion about the exercise   
-
 #### Assignments due next class: 
 - Read [Module 1](http://teaching.polishedsolid.com/ip/mod1/content/index.html) 
 - Read this [article on the Creative Process](https://medium.com/digital-experience-design/how-to-apply-a-design-thinking-hcd-ux-or-any-creative-process-from-scratch-b8786efbf812)  
@@ -21,7 +20,6 @@
 - In class Brainstorming exercise
 - Discuss initial research (e.g. collecting, obsessing, hoarding, remixing)  
 - In class create pairs for the Creative Process Assignment & shortly thereafter a schedule of due dates
-
 #### Assignments due next class: 
 - Read [Module 2](http://teaching.polishedsolid.com/ip/mod2/content/index.html) 
 - Read [Sketching: the Visual Thinking Power Tool](http://www.alistapart.com/articles/sketching-the-visual-thinking-power-tool/) and [The Miseducation of the Doodle](http://www.alistapart.com/articles/the-miseducation-of-the-doodle/)
@@ -37,9 +35,7 @@
 - Opportunities & Gaps 
 - In class drawing exercises 
 - Moodboards, Cornell boxes, etc. 
- 
 #### Assignments due next class: 
-
 - Read [Module 3](http://teaching.polishedsolid.com/ip/mod3/content/index.html) and [Module 4](http://teaching.polishedsolid.com/ip/mod4/content/index.html)
 - Read [Strategic Questions](https://www.context.org/iclib/ic40/peavey/)
 - Write a short and clear one paragraph description of your project idea
@@ -51,9 +47,7 @@
 - Talk about presentations, video and other forms of documentation
 - Discuss [Midterm & Final Project](https://github.com/benedetoula/ideation-prototyping/wiki/Midterm-and-Final-Project)
 - In class start organizing your thoughts 
-
 #### Assignments due next class: 
-
 - Create a [Moodboard](https://www.pinterest.com/search/pins/?q=Moodboards&rs=typed&term_meta[]=Moodboards%7Ctyped), or a [Cornell box](https://www.josephcornellbox.com/gallery_menu03.htm), or any other form of representation of your current idea 
 - Prepare to show your moodboard, concept map, any other visuals and brief description of project so far 
 - Complete [Self Assessment 1](https://github.com/benedetoula/ideation-prototyping/wiki/Self-Assessments) 
@@ -64,9 +58,7 @@
 - Tour of [NYU Makerspace](http://makerspace.engineering.nyu.edu/) 
 - Talk about rapid prototyping 
 - In class quick prototyping exercise
-
 #### Assignments due next class: 
-
 - Read [Module 8](http://teaching.polishedsolid.com/ip/mod5/content/index.html) and [Module 9](http://teaching.polishedsolid.com/ip/mod5/content/index.html)
 - Work on a rough prototype for very early user testing 
 - Come up with a list of questions you would like to answer during your user testing. Document it on your Process Website
@@ -78,7 +70,6 @@
 - Discuss users & personas 
 - Talk about presentation styles 
 - In class work on presentation deck for next week 
-
 #### Assignments due next class: 
 - Collect and layout your ideas, thoughts and materials
 - Prepare to present 
@@ -88,7 +79,6 @@
 - In class watch Creative Process
 - In class Midterm Project showcase 
 - Talk about plans moving forward  
-
 #### Assignments due next class: 
 - Make a plan of attack on how to develop your project for the rest of the semester. Bring the plan and any other material with you when you meet with me next week 
 
@@ -97,7 +87,6 @@
 - In class watch Creative Process
 - Work on your projects in class
 - One-on-one meetings to discuss plan for Final Project 
-
 #### Assignments due next class: 
 - Complete [Self Assessment 2](https://github.com/benedetoula/ideation-prototyping/wiki/Self-Assessments) 
 
@@ -106,16 +95,14 @@
 - In class watch Creative Process
 - More prototyping techniques 
 - Special topics: sustainability, accessibility, user-centered approach 
-
 #### Assignments due next class: 
 - Work on your prototypes 
 
 ## Class 10: Refining - 11/8 
- 
+
 - In class watch Creative Process
 - In class user testing 
 - Discuss finishing 
-
 #### Assignments due next class: 
 - Watch [Finished Not Perfect](https://www.youtube.com/watch?v=lRtV-ugIT0k)
 
@@ -125,9 +112,7 @@
 - Special topics and techniques for finishing your prototypes 
 - packaging things 
 - narrative 
-
 #### Assignments due next class: 
-
 - Watch [Ira Glass on storytelling (all 4 parts)](https://www.youtube.com/watch?v=5pFI9UuC_fc&list=PLE108783228F1E008) 
 - Write a response to Ira Glass on Storytelling and post on your Process Website. _Do not write a summary. In other words, do not regurgitate what he says. Discuss any epiphanies or insights that occurred while watching, how it reflects your own process (or does not and why) or how it will inform or change your own process (or will not and why)._
 - Bust ass 
@@ -140,7 +125,6 @@
 - Process documentation 
 - Things you will carry with you discussion in class 
 - selling your project 
-
 #### Assignments due next class: 
 - project development
 - presentation draft 
@@ -152,7 +136,6 @@
 - In class watch Creative Process
 - one on ones 
 #### Assignments due next class: 
-
 - Complete [Self Assessment 3](https://github.com/benedetoula/ideation-prototyping/wiki/Self-Assessments) 
 
 
