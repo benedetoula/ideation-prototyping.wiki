@@ -52,7 +52,7 @@
 #### Assignments due next class: 
 - Concept map 
 - Prepare to show your moodboard, concept map, any other visuals and brief description of project so far 
-- Complete [Self Assessment 1]() 
+- Complete [Self Assessment 1](https://github.com/benedetoula/ideation-prototyping/wiki/Self-Assessments) 
 
 ## Class 5: Prototyping - 10/4  
 - Quick 5 minute presentations
