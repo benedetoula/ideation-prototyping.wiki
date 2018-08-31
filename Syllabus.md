@@ -123,7 +123,7 @@ Your final grade will be based on a synthesis of quantitative & qualitative rubr
  
 ### Quantitative Grading Overview
 
-* 5% Concept Map
+* 5% [Concept Map](https://github.com/benedetoula/ideation-prototyping/wiki/Concept-Map)
 * 5% Personal Inventory
 * 5% (2.5% each) Self Assessments 
 * 10% Creative Input/Output  
