@@ -117,7 +117,7 @@
 - Discuss finishing 
 
 #### Assignments due next class: 
-- Watch finished not perfect
+- Watch [Finished Not Perfect](https://www.youtube.com/watch?v=lRtV-ugIT0k)
 
 ## Class 11: Finishing - 11/15  
 
