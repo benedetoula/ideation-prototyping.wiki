@@ -130,8 +130,8 @@ Your final grade will be based on a synthesis of quantitative & qualitative rubr
 * 10% [Creative Process Video Documentary and Annotated Bibliography](https://github.com/benedetoula/ideation-prototyping/wiki/Creative-Process) 
 * 15% Participation
 * 15% Process Website & Documentation
-* 15% Midterm Project 
-* 20% Final Project 
+* 15% [Midterm Project](https://github.com/benedetoula/ideation-prototyping/wiki/Midterm-and-Final-Project) 
+* 20% [Final Project](https://github.com/benedetoula/ideation-prototyping/wiki/Midterm-and-Final-Project) 
 
 ### Qualitative Grading Overview
 
