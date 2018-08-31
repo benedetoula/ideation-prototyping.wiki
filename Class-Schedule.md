@@ -41,6 +41,7 @@
 #### Assignments due next class: 
 
 - Read [Module 3](http://teaching.polishedsolid.com/ip/mod3/content/index.html) and [Module 4](http://teaching.polishedsolid.com/ip/mod4/content/index.html)
+- Read [Strategic Questions](https://www.context.org/iclib/ic40/peavey/)
 - Write a short and clear one paragraph description of your project idea
 - [Concept Map](https://github.com/benedetoula/ideation-prototyping/wiki/Concept-Map) 
   
@@ -48,6 +49,7 @@
 - In class review of assignments & discussion
 - Discuss sketching and other visual communication tools 
 - Talk about presentations, video and other forms of documentation
+- Discuss Midterm & Final Projects
 - In class start organizing your thoughts 
 
 #### Assignments due next class: 
@@ -72,7 +74,7 @@
 ## Class 6: User-testing - 10/11  
 
 - In class watch Creative Process 
-- In class user-testing. Collect feedback during crit session 
+- In class user-testing and collect feedback 
 - Discuss users & personas 
 
 #### Assignments due next class: 
