@@ -83,7 +83,7 @@
 - Collect and layout your ideas, thoughts and materials
 - Prepare to present 
 
-## Class 7: Presenting - 10/25  
+## Class 7: Pitching - 10/25  
 
 - In class watch Creative Process
 - In class Midterm Project showcase 
@@ -132,7 +132,7 @@
 
 ## No Class - 11/22  
 
-## Class 12: Wrap-up - 11/29 
+## Class 12: Storytelling - 11/29 
 - In class watch Creative Process
 - Talk about storytelling 
 - Process documentation 
@@ -154,6 +154,6 @@
 - Complete [Self Assessment 3](https://github.com/benedetoula/ideation-prototyping/wiki/Self-Assessments) 
 
 
-## Class 14: Presentations - 12/13  
+## Class 14: Presenting - 12/13  
 - Final Presentations 
 - Wrap up all documentation 
