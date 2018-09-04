@@ -23,7 +23,7 @@ _~Anonymous genius_
 **Office Hours:** Tuesdays & Wednesdays, by appointment      
 
 For in person meetings, please book some office hours below:    
-#### [Office Hours Calendar](https://www.google.com/) 
+#### [Office Hours Calendar](https://calendar.google.com/calendar/selfsched?sstoken=UUk0N1pFYmpOaTFLfGRlZmF1bHR8MThiNWE1MTIxNTAxMzk1Y2U3ZDY4YjFjNGE0NTE3YzA) 
 
 The purpose of the Slack channel is to allow for direct communication among students, posting course-related announcements, discussion and questions. Feel free to share web-related links, articles, and inspiration. This is also a great place to ask questions about what you're working on or things you're struggling with. You may, of course, email me individually, but most likely someone else in the class has the same question so it's a great way to learn from each other.   
 For anything lengthy, personal requests or feedback, please use email to contact me and not Slack.
