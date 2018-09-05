@@ -6,7 +6,7 @@
 - Overview of the course and the syllabus 
 - Overview of the assignments 
 - Talk about the project development process and its phases
-- In class hands-on exercise: Design Thinking workshop 
+- In class hands-on exercise: Fantasy Product workshop 
 - Discussion about the exercise   
 #### Assignments due next class: 
 - Read [Module 1](http://teaching.polishedsolid.com/ip/mod1/content/index.html) 
@@ -97,6 +97,7 @@
 - In class watch Creative Process
 - More prototyping techniques 
 - Special topics: sustainability, accessibility, user-centered approach 
+- In class hands-on exercise: Design Thinking workshop
 #### Assignments due next class: 
 - Work on your prototypes 
 
