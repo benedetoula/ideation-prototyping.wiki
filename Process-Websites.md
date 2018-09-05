@@ -18,6 +18,8 @@ You have several options:
 
 If you don’t already have server space, please attend one of the group registrations for sites.bxmc.poly.edu with Elton Kwok, IDM's Technology Director, eltonkwok@nyu.edu, MAGNET 883.
 
+If you need server space or help with Wordpress installation please follow the following link: bxmc.poly.edu/techsupport 
+
 Group registration for IDM server accounts TBD.
 
 Please remember to bring your laptop with you when you visit a session.
