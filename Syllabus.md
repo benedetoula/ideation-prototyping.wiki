@@ -178,8 +178,8 @@ All assignments are **DUE by 8PM** the night before class.
 * [Midterm & Final Project](https://github.com/benedetoula/ideation-prototyping/wiki/Midterm-and-Final-Project) (could be Future Dystopia/Utopia Project or a product of your own imagination)
 
 ## Materials Needed for Class 
-*   A Notebook or Sketchbook (Analog or Digital (i.e. Evernote, Paper by FiftyThree, etc.))
-*   Digital Camera (You can also use a smart phone.)
+*   A Notebook or Sketchbook (Analog or Digital (i.e. Evernote, Paper by FiftyThree, RocketBook etc.))
+*   Digital Camera (You can also use a smart phone)
 *   Digital Storage (Thumb Drives or External Hard Drive, Laptop, etc)
 
 ### Readings 
@@ -199,7 +199,7 @@ _The following list of required media may be incomplete and is subject to change
 
 ### Suggested Readings
 * [IDEO’s Human-centered Design Toolkit](http://www.designkit.org/resources/1) (available free online)
-* AIGA’s Ethnography Primer (available free online) 
+* [AIGA’s Ethnography Primer](https://www.aiga.org/ethnography-primer) (available free online) 
 * Writing for Visual Thinkers: A Guide for Artists and Designers by Andrea Marks. 
 
 ## Additional Resources
@@ -208,7 +208,7 @@ _The following list of required media may be incomplete and is subject to change
 ## Technology Use in Class
 Laptop computers and other mobile devices are invaluable tools for artists, designers, and students when used responsibly. However, this technology can also be incredibly distracting, especially in the classroom. When in class, you may use your laptops and other devices for any activities pertaining to the course: taking notes, researching material relevant to our readings and discussions, doing homework, making class presentations, etc. However, the following uses are unacceptable: checking email, instant messaging, texting, using social networking sites such as facebook, etc. Also, during class screenings, your laptops should not be used.
 
-Special note on phones. Cellphone use in the classroom is not acceptable. Turn you phone off, or put it airplane mode. Think of the battery life you'll be saving. If you are using a phone in class, it will count as an unexcused absence and negatively affect your grade.
+Special note on phones. **Cellphone use in the classroom is not acceptable**. Turn you phone off, or put it airplane mode. Think of the battery life you'll be saving. If you are using a phone in class, it will count as an unexcused absence and negatively affect your grade.
 
 ## Shop Training
 Using the shop and its facilities (laser cutter, 3D printer, etc.) requires a standard training session. If you are interested in using the shop, please make sure to sign up for a training slot (sign-up sheet on the shop door).
