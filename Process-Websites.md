@@ -14,15 +14,8 @@ You have several options:
 * If you already have a sites.bxmc.poly.edu account, have elton install another instance of wordpress in a directory labeled **ip** (see below)
 * Alternatively create a **ip** directory if you already have server space of your own via an ISP (Internet Service Provider), and install wordpress in that directory.
 
-#### Wordpress Group Registration
+#### Wordpress & Server Registration
 
 If you don’t already have server space, please attend one of the group registrations for sites.bxmc.poly.edu with Elton Kwok, IDM's Technology Director, eltonkwok@nyu.edu, MAGNET 883.
 
 If you need server space or help with Wordpress installation please follow the following link: [bxmc.poly.edu/techsupport](bxmc.poly.edu/techsupport) 
-
-Group registration for IDM server accounts TBD.
-
-Please remember to bring your laptop with you when you visit a session.
-
-If you choose wordpress on bxmc.poly.edu, set up your class website at
-  * http://sites.bxmc.poly.edu/~yourfirstnamelastname/ip
