@@ -120,7 +120,6 @@ There will be separate group and individual exercises and projects that require 
 ## What's Expected of You & Grading
 
 * All work assigned will be completed and delivered on the due date, otherwise you will receive a failing grade for that assignment. In other words, late work will not be accepted.
-* Makeup assignments are only available when discussed with and approved by the instructor in advance of the due date.
 * Each student will be judged on the commitment, fearlessness, and continuous improvement that their work shows. Incomplete or unsatisfactory work will receive a failing grade.
 
 ### Attendance
@@ -130,7 +129,6 @@ There will be separate group and individual exercises and projects that require 
 * 3 latenesses = one absence. 
 * You can get away with two excused or one unexcused absence per semester 
 * Additional absences will affect your grade negatively (3 unexcused absences = one grade decrease, e.g. an A becomes an B)
-* More than 3 unexcused absences a student will receive a failing grade  
 
 ### Participation
 **Participation is imperative** in this class. You are expected to engage actively in class discussions, presentations and workshops and class activities. Asking questions is highly encouraged. There are no stupid questions; if you have a question, most likely somebody else in the room has the same one.
@@ -181,7 +179,6 @@ All assignments are **DUE by 8PM** the night before class.
 ## Materials Needed for Class 
 *   A Notebook or Sketchbook (Analog or Digital (i.e. Evernote, Paper by FiftyThree, RocketBook etc.))
 *   Digital Camera (You can also use a smart phone)
-*   Digital Storage (Thumb Drives or External Hard Drive, Laptop, etc)
 
 ### Readings 
 _The following list of required readings may be incomplete and is subject to change. Please see the course website for updates._
