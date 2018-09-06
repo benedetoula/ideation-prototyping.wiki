@@ -21,7 +21,7 @@ _~Anonymous genius_
 **When:** Thursdays 12:30PM-4:10PM • 3 credit hrs  
 **Where:** 2MTC MAGNET 811  
 **Who:** Benedetta Piantella • benedetta.piantella@nyu.edu  
-**Office Hours:** Tuesdays & Wednesdays, by appointment      
+**Office Hours:** Tuesdays & Wednesdays, by appointment in MAGNET 881      
 
 For in person meetings, please book some office hours below:    
 #### [Office Hours Calendar](https://calendar.google.com/calendar/selfsched?sstoken=UUk0N1pFYmpOaTFLfGRlZmF1bHR8MThiNWE1MTIxNTAxMzk1Y2U3ZDY4YjFjNGE0NTE3YzA) 
