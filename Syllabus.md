@@ -15,7 +15,7 @@ _~Anonymous genius_
 
 ---
 
-##  How to Find Me 
+##  Hello! 
 
 **What:** DM-UY 1143 A • Fall 2018   
 **When:** Thursdays 12:30PM-4:10PM • 3 credit hrs  
