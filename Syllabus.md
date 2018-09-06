@@ -17,10 +17,10 @@ _~Anonymous genius_
 
 ##  How to Find Me 
 
-**Who:** Benedetta Piantella • benedetta.piantella@nyu.edu  
 **What:** DM-UY 1143 A • Fall 2018   
 **When:** Thursdays 12:30PM-4:10PM • 3 credit hrs  
 **Where:** 2MTC MAGNET 811  
+**Who:** Benedetta Piantella • benedetta.piantella@nyu.edu  
 **Office Hours:** Tuesdays & Wednesdays, by appointment      
 
 For in person meetings, please book some office hours below:    
