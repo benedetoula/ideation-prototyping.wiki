@@ -2,7 +2,7 @@ Below is a list of everyone's process website. Please make sure you keep up with
 
 [Claudia Shao](https://wp.nyu.edu/claudiaashao/)  
 [Brandon Win](https://bwin-ip18.tumblr.com/)  
-[Name](glglglg)  
-[Name](glglglg)  
-[Name](glglglg)  
+[Angie Li](https://wp.nyu.edu/angies_process/)  
+[Olivia Bloom](https://wp.nyu.edu/oliviabloomprocesswebsite/)  
+[Yurou Zeng](https://yurouideation.tumblr.com)  
 [Name](glglglg)  
