@@ -5,4 +5,4 @@ Below is a list of everyone's process website. Please make sure you keep up with
 [Angie Li](https://wp.nyu.edu/angies_process/)  
 [Olivia Bloom](https://wp.nyu.edu/oliviabloomprocesswebsite/)  
 [Yurou Zeng](https://yurouideation.tumblr.com)  
-[Name](glglglg)  
+[Egret Liu](https://wp.nyu.edu/egretliu/)  
