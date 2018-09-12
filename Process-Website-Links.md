@@ -6,3 +6,4 @@ Below is a list of everyone's process website. Please make sure you keep up with
 [Yurou Zeng](https://yurouideation.tumblr.com)  
 [Egret Liu](https://wp.nyu.edu/egretliu/)  
 [Mary Li](mary-q-li.tumblr.com)
+[JiYoung Moon](https://jiyoungmoonmoon.tumblr.com/) 
