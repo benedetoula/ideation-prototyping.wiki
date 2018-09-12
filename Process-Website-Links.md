@@ -7,3 +7,4 @@ Below is a list of everyone's process website. Please make sure you keep up with
 [Egret Liu](https://wp.nyu.edu/egretliu/)  
 [Mary Li](mary-q-li.tumblr.com)  
 [JiYoung Moon](https://jiyoungmoonmoon.tumblr.com/) 
+[Yining Wang](https://www.tumblr.com/blog/fakecca) 
