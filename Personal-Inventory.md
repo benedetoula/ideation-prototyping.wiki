@@ -5,3 +5,5 @@ Use your smart phone or a video camera to record footage of the objects along wi
 
 
 Tell us why you chose the object, what it means to you, why you like it or dislike it, etc. Upload the video to YouTube, Vimeo, or NYU Stream, then embed the video in your process website.
+
+Max 3 minutes
