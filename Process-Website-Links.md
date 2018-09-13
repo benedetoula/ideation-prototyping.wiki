@@ -17,4 +17,4 @@ Below is a list of everyone's process website. Please make sure you keep up with
 [Jenni Funt](https://wp.nyu.edu/jennifuntideationprototyping/2018/09/12/ideas/)  
 [Denis Ciocan](https://denisc-idea-proto.tumblr.com/)  
 [Uma Dhamija](https://www.tumblr.com/blog/umaracheldhamija)  
-[Efosi Litombe]()  
+[Efosi Litombe](https://wp.nyu.edu/litombe/)  
