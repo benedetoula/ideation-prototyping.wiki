@@ -5,7 +5,7 @@ Below is a list of everyone's process website. Please make sure you keep up with
 [Olivia Bloom](https://wp.nyu.edu/oliviabloomprocesswebsite/)  
 [Yurou Zeng](https://yurouideation.tumblr.com)  
 [Egret Liu](https://wp.nyu.edu/egretliu/)  
-[Mary Li](mary-q-li.tumblr.com)  
+[Mary Li](https://mary-q-li.tumblr.com/)  
 [JiYoung Moon](https://jiyoungmoonmoon.tumblr.com/)   
 [Yining Wang](https://www.tumblr.com/blog/fakecca)  
 [Lucy Li](https://congxinli.wordpress.com)  
