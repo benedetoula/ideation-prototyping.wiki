@@ -67,7 +67,7 @@
 
 ## Class 6: User-testing - 10/11  
 
-- In class watch Creative Process 
+- In class watch Creative Process (Olivia + Angie) 
 - In class user-testing and collect feedback 
 - Discuss users & personas 
 - Talk about presentation styles 
@@ -76,17 +76,17 @@
 - Collect and layout your ideas, thoughts and materials
 - Prepare to present 
 
-## Class 7: Pitching - 10/25  
+## Class 7: Pitching - 10/18  
 
-- In class watch Creative Process
+- In class watch Creative Process (Uma + Kasper) 
 - In class Midterm Project showcase 
 - Talk about plans moving forward  
 #### Assignments due next class: 
 - Make a plan of attack on how to develop your project for the rest of the semester. Bring the plan and any other material with you when you meet with me next week 
 
-## Class 8: Planning - 10/18  
+## Class 8: Planning - 10/25  
 
-- In class watch Creative Process
+- In class watch Creative Process (Mary + Lucy) 
 - Work on your projects in class
 - One-on-one meetings to discuss plan for Final Project 
 #### Assignments due next class: 
@@ -94,14 +94,14 @@
 
 ## Class 9: Making - 11/1  
 
-- In class watch Creative Process
+- In class watch Creative Process (Brandon + JiYoung)
 - More prototyping techniques 
 - Special topics: sustainability, accessibility, user-centered approach 
 - In class hands-on exercise: Design Thinking workshop
 #### Assignments due next class: 
 - Work on your prototypes 
 
-## Class 10: Refining - 11/8 
+## Class 10: Refining - 11/8 (Alex + Efosi) 
 
 - In class watch Creative Process
 - In class user-testing 
@@ -109,7 +109,7 @@
 #### Assignments due next class: 
 - Watch [Finished Not Perfect](https://www.youtube.com/watch?v=lRtV-ugIT0k)
 
-## Class 11: Finishing - 11/15  
+## Class 11: Finishing - 11/15 (Luke + AJ) 
 
 - In class watch Creative Process
 - Special topics and techniques for finishing your prototypes 
@@ -120,10 +120,10 @@
 - Write a response to Ira Glass on Storytelling and post on your Process Website. _Do not write a summary. In other words, do not regurgitate what he says. Discuss any epiphanies or insights that occurred while watching, how it reflects your own process (or does not and why) or how it will inform or change your own process (or will not and why)._
 - Work on your Final Project 
 
-## No Class - 11/22  
+## No Class - 11/22 (Jenni + Yining)
 
 ## Class 12: Storytelling - 11/29 
-- In class watch Creative Process
+- In class watch Creative Process (Jenni + Yining, Denis + Egret) 
 - Talk about storytelling 
 - Process documentation 
 - Discuss in class the things you learned that you will carry with you 
@@ -136,7 +136,7 @@
 
 ## Class 13: One-on-Ones - 12/6  
 
-- In class watch Creative Process
+- In class watch Creative Process (Chris + Yurou) 
 - Work in class on Final Project and Presentation
 - One-on-ones with me 
 #### Assignments due next class: 
