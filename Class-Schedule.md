@@ -20,7 +20,6 @@
 - In class review of assignments & discussion
 - Talk about generating new ideas 
 - In class Brainstorming exercise
-- Discuss initial research (e.g. collecting, obsessing, hoarding, remixing)  
 - In class create pairs for the Creative Process Assignment & shortly thereafter a schedule of due dates
 #### Assignments due next class: 
 - Read [Module 2](http://teaching.polishedsolid.com/ip/mod2/content/index.html) 
@@ -32,11 +31,11 @@
 ## Class 3: Researching - 9/20  
 
 - In class review of assignments & discussion
+- Discuss initial research (e.g. collecting, obsessing, hoarding, remixing)  
 - Dig deeper: literary review & other search tools 
 - Competitive analysis, aka what else is out there? 
 - Opportunities & Gaps 
 - In class drawing exercises 
-- Moodboards, Cornell boxes, etc. 
 #### Assignments due next class: 
 - Read [Module 3](http://teaching.polishedsolid.com/ip/mod3/content/index.html) and [Module 4](http://teaching.polishedsolid.com/ip/mod4/content/index.html)
 - Read [Strategic Questions](https://www.context.org/iclib/ic40/peavey/)
@@ -45,8 +44,9 @@
   
 ## Class 4: Communicating Ideas - 9/27  
 - In class review of assignments & discussion
-- Discuss sketching and other visual communication tools 
-- Talk about presentations, video and other forms of documentation
+- Tour of [NYU Makerspace](http://makerspace.engineering.nyu.edu/) 
+- Talk about presentations, video and other forms of documentation & prototypes
+- Moodboards, Cornell boxes, etc. 
 - Discuss [Midterm & Final Project](https://github.com/benedetoula/ideation-prototyping/wiki/Midterm-and-Final-Project)
 - In class start organizing your thoughts 
 #### Assignments due next class: 
@@ -57,8 +57,8 @@
 ## Class 5: Prototyping - 10/4  
 - In class Quick 5 minute presentations
 - Discuss breaking projects up into smaller chunks 
-- Tour of [NYU Makerspace](http://makerspace.engineering.nyu.edu/) 
 - Talk about rapid prototyping 
+- Discuss users & personas
 - In class quick prototyping exercise
 #### Assignments due next class: 
 - Read [Module 8](http://teaching.polishedsolid.com/ip/mod5/content/index.html) and [Module 9](http://teaching.polishedsolid.com/ip/mod5/content/index.html)
