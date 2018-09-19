@@ -101,17 +101,17 @@
 #### Assignments due next class: 
 - Work on your prototypes 
 
-## Class 10: Refining - 11/8 (Alex + Efosi) 
+## Class 10: Refining - 11/8  
 
-- In class watch Creative Process
+- In class watch Creative Process (Alex + Efosi)
 - In class user-testing 
 - Discuss finishing 
 #### Assignments due next class: 
 - Watch [Finished Not Perfect](https://www.youtube.com/watch?v=lRtV-ugIT0k)
 
-## Class 11: Finishing - 11/15 (Luke + AJ) 
+## Class 11: Finishing - 11/15  
 
-- In class watch Creative Process
+- In class watch Creative Process (Luke + AJ)
 - Special topics and techniques for finishing your prototypes 
 - Packaging things and wrapping up 
 - Talk about narrative 
@@ -120,7 +120,7 @@
 - Write a response to Ira Glass on Storytelling and post on your Process Website. _Do not write a summary. In other words, do not regurgitate what he says. Discuss any epiphanies or insights that occurred while watching, how it reflects your own process (or does not and why) or how it will inform or change your own process (or will not and why)._
 - Work on your Final Project 
 
-## No Class - 11/22 (Jenni + Yining)
+## No Class - 11/22
 
 ## Class 12: Storytelling - 11/29 
 - In class watch Creative Process (Jenni + Yining, Denis + Egret) 
