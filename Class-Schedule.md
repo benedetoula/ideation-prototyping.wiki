@@ -45,7 +45,6 @@
 ## Class 4: Communicating Ideas - 9/27  
 - In class review of assignments & discussion
 - Tour of [NYU Makerspace](http://makerspace.engineering.nyu.edu/) 
-- Talk about presentations, video and other forms of documentation & prototypes
 - Moodboards, Cornell boxes, etc. 
 - Discuss [Midterm & Final Project](https://github.com/benedetoula/ideation-prototyping/wiki/Midterm-and-Final-Project)
 - In class start organizing your thoughts 
@@ -58,8 +57,7 @@
 - In class Quick 5 minute presentations
 - Discuss breaking projects up into smaller chunks 
 - Talk about rapid prototyping 
-- Discuss users & personas
-- In class quick prototyping exercise
+- In class Design Thinking workshop 
 #### Assignments due next class: 
 - Read [Module 8](http://teaching.polishedsolid.com/ip/mod5/content/index.html) and [Module 9](http://teaching.polishedsolid.com/ip/mod5/content/index.html)
 - Work on a rough prototype for very early user testing 
