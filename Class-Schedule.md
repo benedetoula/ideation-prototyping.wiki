@@ -59,7 +59,7 @@
 - Talk about rapid prototyping 
 - In class Design Thinking workshop 
 #### Assignments due next class: 
-- Read [Module 8](http://teaching.polishedsolid.com/ip/mod5/content/index.html) and [Module 9](http://teaching.polishedsolid.com/ip/mod5/content/index.html)
+- Read [Module 5](http://teaching.polishedsolid.com/ip/mod5/content/index.html)
 - Work on a rough prototype for very early user testing 
 - Come up with a list of questions you would like to answer during your user testing. Document it on your Process Website
 
