@@ -6,6 +6,6 @@ There will be two self assessments for the course. One will be due at midterm an
 
 Links to the Self Assessments will be added below:
 
-[Self Assessment 1](hhhhhhh)  
-[Self Assessment 2](hhhhhhh)  
-[Self Assessment 3](hhhhhhh)  
+[Self Assessment 1](https://docs.google.com/forms/d/e/1FAIpQLScZ1zhsQtxuEW1BiY6ydEiHK_BDJqMpURgjewMt04H9x8Sepg/viewform?usp=sf_link)  
+[Self Assessment 2]()  
+[Self Assessment 3]()  
