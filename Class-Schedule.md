@@ -51,9 +51,8 @@
 - Discuss [Midterm & Final Project](https://github.com/benedetoula/ideation-prototyping/wiki/Midterm-and-Final-Project)
 - In class start organizing your thoughts 
 #### Assignments due next class: 
-- Read [Module 5](http://teaching.polishedsolid.com/ip/mod5/content/index.html)
 - Create a [Moodboard](https://www.pinterest.com/search/pins/?q=Moodboards&rs=typed&term_meta[]=Moodboards%7Ctyped), or a [Cornell box](https://www.josephcornellbox.com/gallery_menu03.htm), or any other form of representation of your idea 
-- Prepare to share with the class a 5 minute presentation that includes the following:
+- Tidy up and prepare to share with the class a 5 minute presentation that includes the following:
    - Brief description of the idea so far
    - Concept map 
    - Moodboard/Cornell Box
@@ -67,6 +66,7 @@
 - Talk about rapid prototyping 
 - In class Design Thinking workshop 
 #### Assignments due next class: 
+- Read [Module 8](http://teaching.polishedsolid.com/ip/mod9/content/index.html#/?_k=f510ls)
 - Work on a rough prototype for very early user testing 
 - Come up with a list of questions you would like to answer during your user testing. Document it on your Process Website
 - Creative Input/Output 
