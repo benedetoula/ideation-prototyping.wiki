@@ -171,7 +171,7 @@ Your final grade will be based on a synthesis of quantitative & qualitative rubr
 * [Process Website & Documentation](https://github.com/benedetoula/ideation-prototyping/wiki/Process-Websites)
 * [Self Assessments](https://github.com/benedetoula/ideation-prototyping/wiki/Self-Assessments)
 
-All assignments are **DUE by 8PM** the night before class.
+All assignments are **DUE by 8PM** the night before class. You must post the link to your assignments on the [#assignments channel](https://benedetta-idm-classes.slack.com/messages/CD2EKPYRK) on Slack at that time.   
 
 ### Projects
 * [Midterm & Final Project](https://github.com/benedetoula/ideation-prototyping/wiki/Midterm-and-Final-Project) (could be Future Dystopia/Utopia Project or a product of your own imagination)
