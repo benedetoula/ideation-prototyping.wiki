@@ -61,10 +61,12 @@
 - Creative Input/Output 
 
 ## Class 5: Prototyping - 10/4  
-- In class Quick 5 minute presentations
-- Discuss breaking projects up into smaller chunks 
-- Talk about rapid prototyping 
-- In class Design Thinking workshop 
+- In class Quick 5 minute presentations and feedback 
+- Discuss breaking projects up into smaller chunks & next steps 
+- Talk about rapid prototyping needs for the projects 
+- Introduce users & personas 
+- In class start thinking about what you want to user test and prototype for next week 
+
 #### Assignments due next class: 
 - Read [Module 8](http://teaching.polishedsolid.com/ip/mod9/content/index.html#/?_k=f510ls)
 - Work on a rough prototype for very early user testing 
@@ -75,7 +77,7 @@
 
 - In class watch Creative Process (Olivia + Angie) 
 - In class user-testing and collect feedback 
-- Discuss users & personas 
+- Review users & personas 
 - Talk about presentation styles 
 - In class work on presentation deck for next week 
 #### Assignments due next class: 
