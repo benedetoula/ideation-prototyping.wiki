@@ -68,7 +68,7 @@
 - In class start thinking about what you want to user test and prototype for next week 
 
 #### Assignments due next class: 
-- Read [Module 8](http://teaching.polishedsolid.com/ip/mod9/content/index.html#/?_k=f510ls)
+- Read [Module 8](http://teaching.polishedsolid.com/ip/mod9/content/index.html#/?_k=f510ls) (only the Prototyping section)
 - Work on a rough prototype for very early user testing 
 - Come up with a list of questions you would like to answer during your user testing. Document it on your Process Website
 - Creative Input/Output 
