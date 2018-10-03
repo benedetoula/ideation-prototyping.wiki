@@ -68,12 +68,14 @@
 - In class start thinking about what you want to user test and prototype for next week 
 
 #### Assignments due next class: 
+- Read Chapter II in the book [The Craft of Research](https://www.amazon.com/Research-Chicago-Writing-Editing-Publishing/dp/022623973X/ref=sr_1_1?ie=UTF8&qid=1538525001&sr=8-1&keywords=the+craft+of+research+4th+edition) (available online through your NYU account and the NYU Library)
+- Write a post on your Process Website with questions about your project that you want to answer through the next steps
 - Read [Module 8](http://teaching.polishedsolid.com/ip/mod9/content/index.html#/?_k=f510ls) (only the Prototyping section)
 - Work on a rough prototype for very early user testing 
 - Come up with a list of questions you would like to answer during your user testing. Document it on your Process Website
 - Creative Input/Output 
 
-## Class 6: User-testing - 10/11  
+## Class 6: Play-testing - 10/11  
 
 - In class watch Creative Process (Olivia + Angie) 
 - In class user-testing and collect feedback 
