@@ -62,9 +62,7 @@
 
 ## Class 5: Prototyping - 10/4  
 - In class Quick 5 minute presentations and feedback 
-- Discuss breaking projects up into smaller chunks & next steps 
 - Talk about rapid prototyping needs for the projects 
-- Introduce users & personas 
 - In class start thinking about what you want to user test and prototype for next week 
 
 #### Assignments due next class: 
@@ -78,22 +76,29 @@
 ## Class 6: Play-testing - 10/11  
 
 - In class watch Creative Process (Olivia + Angie) 
-- In class user-testing and collect feedback 
-- Review users & personas 
-- Talk about presentation styles 
-- In class work on presentation deck for next week 
+- In class play-testing and collect feedback 
 #### Assignments due next class: 
 - Collect and layout your ideas, thoughts and materials
-- Prepare to present 
+- Prepare to present your idea so far for the Midterm, your slides should cover:
+   - Brief explanation of the idea
+   - Moodboard/Cornell Box
+   - Storyboard/User journey 
+   - Any other prototype/visual you might have that helps conveying your idea  
+   - Questions you want to investigate through this project
+   - Next steps
+- Document your progress on the Process Website
 - Creative Input/Output 
 
 ## Class 7: Pitching - 10/18  
 
 - In class watch Creative Process (Uma + Kasper) 
 - In class Midterm Project showcase 
+- Discuss breaking projects up into smaller chunks & next steps 
+- Introduce users & personas 
 - Talk about plans moving forward  
 #### Assignments due next class: 
 - Make a plan of attack on how to develop your project for the rest of the semester. Bring the plan and any other material with you when you meet with me next week 
+- Document your progress on the Process Website
 - Creative Input/Output 
 
 ## Class 8: Planning - 10/25  
@@ -103,16 +108,17 @@
 - One-on-one meetings to discuss plan for Final Project 
 #### Assignments due next class: 
 - Complete [Self Assessment 2](https://github.com/benedetoula/ideation-prototyping/wiki/Self-Assessments) 
+- Document your progress on the Process Website
 - Creative Input/Output 
 
 ## Class 9: Making - 11/1  
 
 - In class watch Creative Process (Brandon + JiYoung)
-- More prototyping techniques 
 - Special topics: sustainability, accessibility, user-centered approach 
 - In class hands-on exercise: Design Thinking workshop
 #### Assignments due next class: 
 - Work on your prototypes 
+- Document your progress on the Process Website
 - Creative Input/Output 
 
 ## Class 10: Refining - 11/8  
@@ -122,6 +128,7 @@
 - Discuss finishing 
 #### Assignments due next class: 
 - Watch [Finished Not Perfect](https://www.youtube.com/watch?v=lRtV-ugIT0k)
+- Document your progress on the Process Website
 - Creative Input/Output 
 
 ## Class 11: Finishing - 11/15  
@@ -133,6 +140,7 @@
 - Watch [Ira Glass on storytelling (all 4 parts)](https://www.youtube.com/watch?v=5pFI9UuC_fc&list=PLE108783228F1E008) 
 - Write a response to Ira Glass on Storytelling and post on your Process Website. _Do not write a summary. In other words, do not regurgitate what he says. Discuss any epiphanies or insights that occurred while watching, how it reflects your own process (or does not and why) or how it will inform or change your own process (or will not and why)._
 - Work on your Final Project 
+- Document your progress on the Process Website
 - Creative Input/Output 
 
 ## No Class - 11/22
@@ -148,6 +156,7 @@
 - Draft of presentation 
 - Organize materials for our one-on-one meeting
 - Compile a list of lessons learned 
+- Document your progress on the Process Website
 - Creative Input/Output 
 
 ## Class 13: One-on-Ones - 12/6  
@@ -157,6 +166,7 @@
 - One-on-ones with me 
 #### Assignments due next class: 
 - Complete [Self Assessment 3](https://github.com/benedetoula/ideation-prototyping/wiki/Self-Assessments) 
+- Document your progress on the Process Website
 - Creative Input/Output 
 
 ## Class 14: Presenting - 12/13  
