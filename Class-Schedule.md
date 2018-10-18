@@ -93,7 +93,7 @@
 
 - In class watch Creative Process (Uma + Kasper) 
 - In class Midterm Project showcase 
-- Discuss breaking projects up into [Phases](https://docs.google.com/document/d/1-YzP4xJyOjoUwP3F-HebTsFTtGe4A4Dq3_6gY0eq-r4/edit?usp=sharing) & next steps 
+- Discuss breaking projects up into [Phases](https://docs.google.com/document/d/1LXnj7CLqD_B-xrVDdroOPIaFibyAmE3w6eNxvIYv9Qw/edit?usp=sharing) & next steps 
 - Introduce users & personas 
 - Talk about plans moving forward  
 #### Assignments due next class: 
