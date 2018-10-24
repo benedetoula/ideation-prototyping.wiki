@@ -108,17 +108,14 @@
 
 ## Class 8: Planning - 10/25  
 
-- In class watch Creative Process (Mary + Lucy) 
-- Work on your projects in class
 - One-on-one meetings to discuss plan for Final Project 
 #### Assignments due next class: 
-- Complete [Self Assessment 2](https://github.com/benedetoula/ideation-prototyping/wiki/Self-Assessments) 
 - Document your progress on the Process Website
 - Creative Input/Output 
 
 ## Class 9: Making - 11/1  
 
-- In class watch Creative Process (Brandon + JiYoung)
+- In class watch Creative Process (Brandon + JiYoung, and Mary + Lucy)
 - Special topics: sustainability, accessibility, user-centered approach 
 - In class hands-on exercise: Design Thinking workshop
 #### Assignments due next class: 
