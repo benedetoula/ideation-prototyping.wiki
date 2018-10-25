@@ -116,7 +116,7 @@
 ## Class 9: Making - 11/1  
 
 - In class watch Creative Process (Brandon + JiYoung, and Mary + Lucy)
-- Special topics: sustainability, accessibility, user-centered approach 
+- Discuss and identify users & personas
 - In class hands-on exercise: Design Thinking workshop
 #### Assignments due next class: 
 - Work on your prototypes 
@@ -126,6 +126,7 @@
 ## Class 10: Refining - 11/8  
 
 - In class watch Creative Process (Alex + Efosi)
+- Special topics: sustainability, accessibility, user-centered approach 
 - In class user-testing 
 - Discuss finishing 
 #### Assignments due next class: 
