@@ -117,11 +117,16 @@
 
 - In class watch Creative Process (Brandon + JiYoung, and Mary + Lucy)
 - Discuss and identify users & personas
+- Discuss Stakeholders & Stakeholder maps
+- Experts & Questions 
 - In class hands-on exercise: Design Thinking workshop
 #### Assignments due next class: 
-- Work on your prototypes 
+- Write down questions for users, stakeholders & experts 
+- Identify users, stakeholders & experts
+- Stakeholder map 
+- Experiment / prototype 
 - Document your progress on the Process Website
-- Creative Input/Output 
+- Creative input/output 
 
 ## Class 10: Refining - 11/8  
 
