@@ -131,19 +131,18 @@
 ## Class 10: Refining - 11/8  
 
 - In class watch Creative Process (Alex + Efosi)
-- Special topics: sustainability, accessibility, user-centered approach 
-- In class user-testing 
-- Discuss finishing 
+- Discuss final plan for the semester
+- In class work on questions for experts 
+- In class work on prototypes and discuss prototyping techniques
 #### Assignments due next class: 
 - Watch [Finished Not Perfect](https://www.youtube.com/watch?v=lRtV-ugIT0k)
 - Document your progress on the Process Website
 - Creative Input/Output 
 
-## Class 11: Finishing - 11/15  
+## Class 11: Iterating & Finishing - 11/15  
 - In class watch Creative Process (Luke + AJ)
-- Special topics and techniques for finishing your prototypes 
-- Packaging things and wrapping up 
-- Talk about narrative 
+- In class user-testing 
+- Special topics: sustainability, accessibility, user-centered approach 
 #### Assignments due next class: 
 - Watch [Ira Glass on storytelling (all 4 parts)](https://www.youtube.com/watch?v=5pFI9UuC_fc&list=PLE108783228F1E008) 
 - Write a response to Ira Glass on Storytelling and post on your Process Website. _Do not write a summary. In other words, do not regurgitate what he says. Discuss any epiphanies or insights that occurred while watching, how it reflects your own process (or does not and why) or how it will inform or change your own process (or will not and why)._
@@ -151,14 +150,14 @@
 - Document your progress on the Process Website
 - Creative Input/Output 
 
-## No Class - 11/22
+## No Class - 11/22 
 
 ## Class 12: Storytelling - 11/29 
 - In class watch Creative Process (Jenni + Yining, Denis + Egret) 
-- Talk about storytelling 
+- Talk about narrative & storytelling 
 - Process documentation 
 - Discuss in class the things you learned that you will carry with you 
-- Selling your project 
+- Pitching & selling your project 
 #### Assignments due next class: 
 - Continue working on Final Project
 - Draft of presentation 
@@ -173,7 +172,7 @@
 - Work in class on Final Project and Presentation
 - One-on-ones with me 
 #### Assignments due next class: 
-- Complete [Self Assessment 3](https://github.com/benedetoula/ideation-prototyping/wiki/Self-Assessments) 
+- Complete [Self Assessment 2](https://github.com/benedetoula/ideation-prototyping/wiki/Self-Assessments) 
 - Document your progress on the Process Website
 - Creative Input/Output 
 
