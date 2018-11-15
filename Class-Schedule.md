@@ -144,11 +144,14 @@
 - In class user-testing 
 - Special topics: sustainability, accessibility, user-centered approach 
 #### Assignments due next class: 
-- Watch [Ira Glass on storytelling (all 4 parts)](https://www.youtube.com/watch?v=5pFI9UuC_fc&list=PLE108783228F1E008) 
-- Write a response to Ira Glass on Storytelling and post on your Process Website. _Do not write a summary. In other words, do not regurgitate what he says. Discuss any epiphanies or insights that occurred while watching, how it reflects your own process (or does not and why) or how it will inform or change your own process (or will not and why)._
+- User test more outside of class 
+- Changes to the design based on feedback  
+- Iterate on your prototypes / Experiment more
 - Work on your Final Project 
 - Document your progress on the Process Website
 - Creative Input/Output 
+- Watch [Ira Glass on storytelling (all 4 parts)](https://www.youtube.com/watch?v=5pFI9UuC_fc&list=PLE108783228F1E008) 
+- Write a response to Ira Glass on Storytelling and post on your Process Website. _Do not write a summary. In other words, do not regurgitate what he says. Discuss any epiphanies or insights that occurred while watching, how it reflects your own process (or does not and why) or how it will inform or change your own process (or will not and why)._
 
 ## No Class - 11/22 
 
