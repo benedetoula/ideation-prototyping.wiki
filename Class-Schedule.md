@@ -142,7 +142,7 @@
 ## Class 11: Iterating & Finishing - 11/15  
 - In class watch Creative Process (Luke + AJ)
 - In class user-testing 
-- Special topics: sustainability, accessibility, user-centered approach 
+- Important topics: [Sustainability, Accessibility, User-centered approach](https://docs.google.com/presentation/d/1bMw5bvYEsnabOqVV20bobssZTCuVUigJltr9nqNEO8E/edit?usp=sharing) 
 #### Assignments due next class: 
 - User test more outside of class 
 - Changes to the design based on feedback  
