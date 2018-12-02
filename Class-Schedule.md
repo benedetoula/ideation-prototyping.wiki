@@ -171,7 +171,6 @@
 
 ## Class 13: One-on-Ones - 12/6  
 
-- In class watch Creative Process (Chris + Yurou) 
 - Work in class on Final Project and Presentation
 - One-on-ones with me 
 #### Assignments due next class: 
@@ -180,6 +179,8 @@
 - Creative Input/Output 
 
 ## Class 14: Presenting - 12/13  
+- In class watch Creative Process (Chris + Yurou) 
 - Final Presentations 
 #### Assignments: 
 - Wrap up all documentation and tie all loose ends 
+- Get ready for the Ideation & Prototyping Show
