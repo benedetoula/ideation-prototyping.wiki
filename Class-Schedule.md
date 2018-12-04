@@ -157,10 +157,11 @@
 
 ## Class 12: Storytelling - 11/29 
 - In class watch Creative Process (Jenni + Yining, Denis + Egret) 
-- Talk about narrative & storytelling 
+- Talk about [Narrative & Storytelling](https://drive.google.com/open?id=1wM5V0EtyuMz1wbB6PGE4SLJt6FUzD4xCi2nBdQtkB38) 
 - Process documentation 
 - Discuss in class the things you learned that you will carry with you 
-- Pitching & selling your project 
+- In class prototyping help with Xu & I 
+- In class Guest 
 #### Assignments due next class: 
 - Continue working on Final Project
 - Draft of presentation 
