@@ -175,7 +175,6 @@
 - Work in class on Final Project and Presentation
 - One-on-ones with me 
 #### Assignments due next class: 
-- Complete [Self Assessment 2](https://github.com/benedetoula/ideation-prototyping/wiki/Self-Assessments) 
 - Document your progress on the Process Website
 - Creative Input/Output 
 
@@ -185,3 +184,4 @@
 #### Assignments: 
 - Wrap up all documentation and tie all loose ends 
 - Get ready for the Ideation & Prototyping Show
+- Complete [Self Assessment 2](https://goo.gl/forms/mKgkx4quAup5t9V83) 
